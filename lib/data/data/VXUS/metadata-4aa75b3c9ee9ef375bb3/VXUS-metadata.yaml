@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- international_equity
+asset_hash: 4aa75b3c9ee9ef375bb3
+benchmark_asset: IXUS
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The manager employs an indexing investment approach designed to track
+  the performance of the FTSE Global All Cap ex US Index, a float-adjusted market-capitalization-weighted
+  index designed to measure equity market performance of companies located in developed
+  and emerging markets, excluding the United States. The fund invests all, or substantially
+  all, of its assets in the common stocks included in its target index.
+morningstar_rating: 4.0
+name: Vanguard Total International St
+ticker: VXUS

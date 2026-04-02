@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: 12cde3d4f8e4e75c4e96
+benchmark_asset: VIG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The fund generally will invest at least 80% of its assets in the component\
+  \ securities of its underlying index and in investments that have economic characteristics\
+  \ that are substantially identical to the component securities of its underlying\
+  \ index. The underlying index is a subset of the Morningstar\xAE U.S. Market IndexSM,\
+  \ which is a broad market index that represents approximately 97% of the market\
+  \ capitalization of publicly-traded U.S. stocks."
+morningstar_rating: 5.0
+name: iShares Core Dividend Growth ET
+ticker: DGRO

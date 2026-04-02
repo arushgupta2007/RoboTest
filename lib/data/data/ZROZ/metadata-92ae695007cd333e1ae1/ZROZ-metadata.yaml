@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- long_term_bond
+asset_hash: 92ae695007cd333e1ae1
+benchmark_asset: EDV
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund invests at least 80% of its total assets (exclusive of collateral
+  held from securities lending) in the component securities of the ICE BofA Long U.S.
+  Treasury Principal STRIPS Index (the "underlying index"). The underlying index is
+  an unmanaged index comprised of long maturity Separate Trading of Registered Interest
+  and Principal of Securities ("STRIPS") representing the final principal payment
+  of U.S. Treasury bonds.
+morningstar_rating: 1.0
+name: PIMCO 25  Year Zero Coupon U.S.
+ticker: ZROZ

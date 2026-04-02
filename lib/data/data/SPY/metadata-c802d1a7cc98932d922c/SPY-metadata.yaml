@@ -1,0 +1,13 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: c802d1a7cc98932d922c
+benchmark_asset: VOO
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The trust seeks to achieve its investment objective by holding a portfolio\
+  \ of the common stocks that are included in the index (the \u201CPortfolio\u201D\
+  ), with the weight of each stock in the Portfolio substantially corresponding to\
+  \ the weight of such stock in the index."
+morningstar_rating: 4.0
+name: State Street SPDR S&P 500 ETF T
+ticker: SPY

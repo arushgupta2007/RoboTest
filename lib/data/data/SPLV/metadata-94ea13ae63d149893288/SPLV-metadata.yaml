@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- low_vol_equity
+asset_hash: 94ea13ae63d149893288
+benchmark_asset: SPY
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The fund generally will invest at least 90% of its total assets in the\
+  \ securities that comprise the underlying index. Strictly in accordance with its\
+  \ guidelines and mandated procedures, S&P Dow Jones Indices LLC (the \u201Cindex\
+  \ Provider\u201D) compiles, maintains and calculates the underlying index, which\
+  \ is designed to measure the performance of the 100 least volatile constituents\
+  \ of the S&P 500 \xAE Index over the past 12 months as determined by the index Provider."
+morningstar_rating: 2.0
+name: 'Invesco S&P 500 Low Volatility '
+ticker: SPLV

@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- low_vol_equity
+asset_hash: 00c188a7d621c3afff9b
+benchmark_asset: EEM
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund generally will invest at least 80% of its assets in the component
+  securities of the underlying index and in investments that have economic characteristics
+  that are substantially identical to the component securities of the underlying index.
+  The index measures the performance of equity securities in global emerging markets
+  that, in the aggregate, have lower volatility relative to the broader large- and
+  mid-cap global emerging market equities.
+morningstar_rating: 2.0
+name: iShares MSCI Emerging Markets M
+ticker: EEMV

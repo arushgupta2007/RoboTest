@@ -1,0 +1,10 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- uninvestable
+asset_hash: null
+benchmark_asset: DCOILWTICO
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- fred
+description: Definitions, Sources and Explanatory Notes (http://www.eia.doe.gov/dnav/pet/TblDefs/pet_pri_spt_tbldef2.asp)
+morningstar_rating: 3.0
+name: 'Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma'
+ticker: DCOILWTICO

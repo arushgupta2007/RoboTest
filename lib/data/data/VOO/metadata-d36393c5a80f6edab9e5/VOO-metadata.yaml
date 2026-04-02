@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: d36393c5a80f6edab9e5
+benchmark_asset: SPY
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund employs an indexing investment approach designed to track the
+  performance of the Standard & Poor's 500 Index, a widely recognized benchmark of
+  U.S. stock market performance that is dominated by the stocks of large U.S. companies.
+  The advisor attempts to replicate the target index by investing all, or substantially
+  all, of its assets in the stocks that make up the index, holding each stock in approximately
+  the same proportion as its weighting in the index. The fund is non-diversified.
+morningstar_rating: 4.0
+name: Vanguard S&P 500 ETF
+ticker: VOO

@@ -1,0 +1,13 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_term_bond
+asset_hash: 3f40048c6134cdc0f3a1
+benchmark_asset: IEF
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund invests in financial instruments that ProShare Advisors believes,
+  in combination, should produce daily returns consistent with the Daily Target. The
+  index is designed to measure the performance of U.S. dollar denominated sovereign
+  debt publicly issued by the U.S. government. The fund is non-diversified.
+morningstar_rating: 3.0
+name: ProShares Ultra 7-10 Year Treas
+ticker: UST

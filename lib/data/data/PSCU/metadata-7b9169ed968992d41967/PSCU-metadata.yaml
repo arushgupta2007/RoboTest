@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- small_cap_equity
+asset_hash: 7b9169ed968992d41967
+benchmark_asset: IJR
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund generally will invest at least 90% of its total assets in the
+  securities that comprise the index. Strictly in accordance with its guidelines and
+  mandated procedures, S&P Dow Jones Indices, LLC compiles, maintains and calculates
+  the index, which is designed to measure the performance of securities of small-capitalization
+  U.S. companies in the utilities and communication services sectors, as defined by
+  the Global Industry Classification Standard. The fund is non-diversified.
+morningstar_rating: 4.0
+name: 'Invesco S&P SmallCap Utilities '
+ticker: PSCU

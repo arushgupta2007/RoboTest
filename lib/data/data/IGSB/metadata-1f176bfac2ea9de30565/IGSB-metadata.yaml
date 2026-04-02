@@ -1,0 +1,16 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- short_term_bond
+asset_hash: 1f176bfac2ea9de30565
+benchmark_asset: SPSB
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The index measures the performance of investment-grade corporate bonds
+  of both U.S. and non-U.S. issuers that are U.S. dollar-denominated and publicly
+  issued in the U.S. domestic market and have a remaining maturity of greater than
+  or equal to one year and less than five years. The fund will invest at least 80%
+  of its assets in the component securities of the index, and the fund will invest
+  at least 90% of its assets in fixed income securities of the types included in the
+  underlying index that BFA believes will help the fund track the index.
+morningstar_rating: 4.0
+name: iShares 1-5 Year Investment Gra
+ticker: IGSB

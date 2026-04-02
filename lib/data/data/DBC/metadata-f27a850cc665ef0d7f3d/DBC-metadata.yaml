@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: f27a850cc665ef0d7f3d
+benchmark_asset: PDBC
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund pursues its investment objective by investing in a portfolio
+  of exchange-traded futures on Light Sweet Crude Oil (WTI), Heating Oil, RBOB Gasoline,
+  Natural Gas, Brent Crude, Gold, Silver, Aluminum, Zinc, Copper Grade A, Corn, Wheat,
+  Soybeans, and Sugar. The index is composed of notional amounts of each of these
+  commodities.
+morningstar_rating: 3.0
+name: Invesco DB Commodity Index Trac
+ticker: DBC

@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_cap_equity
+asset_hash: 44b01420d8e3a93a1392
+benchmark_asset: VOT
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The index measures the performance of the mid-capitalization growth sector
+  of the U.S. equity market, as defined by Russell. The fund generally will invest
+  at least 80% of its assets in the component securities of its underlying index and
+  may invest up to 20% of its assets in certain futures, options and swap contracts,
+  cash and cash equivalents.
+morningstar_rating: 4.0
+name: iShares Russell Midcap Growth E
+ticker: IWP

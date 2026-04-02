@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- high_yield_bond
+asset_hash: 0ccaacdadf7d43d9ab32
+benchmark_asset: HYG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund invests substantially all, but at least 80%, of its total assets
+  in the securities comprising the index and in securities that the Adviser determines
+  have economic characteristics that are substantially identical to the economic characteristics
+  of the securities that comprise the index. The index is designed to measure the
+  performance of U.S. dollar denominated below investment grade corporate debt publicly
+  issued in the U.S. domestic market.
+morningstar_rating: 4.0
+name: State Street SPDR Portfolio Hig
+ticker: SPHY

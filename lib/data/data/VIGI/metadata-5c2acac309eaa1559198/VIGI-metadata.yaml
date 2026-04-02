@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- international_equity
+asset_hash: 5c2acac309eaa1559198
+benchmark_asset: VXUS
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The index focuses on common stocks of high-quality companies located
+  in developed and emerging markets, excluding the U.S., that have both the ability
+  and the commitment to grow their dividends over time. The manager attempts to replicate
+  the Target Index by investing all, or substantially all, of its assets in the stocks
+  that make up the target index. The fund is non-diversified.
+morningstar_rating: 3.0
+name: Vanguard International Dividend
+ticker: VIGI

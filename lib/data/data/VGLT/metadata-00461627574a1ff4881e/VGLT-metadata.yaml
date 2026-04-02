@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- long_term_bond
+asset_hash: 00461627574a1ff4881e
+benchmark_asset: TLT
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund employs an indexing investment approach designed to track the
+  performance of the Bloomberg U.S. Long Treasury Index. This index includes fixed
+  income securities issued by the U.S. Treasury (not including inflation-protected
+  bonds, floating rate securities and certain other security types), with maturities
+  greater than 10 years. Under normal circumstances, at least 80% of the fund's assets
+  will be invested in bonds included in the index.
+morningstar_rating: 3.0
+name: Vanguard Long-Term Treasury ETF
+ticker: VGLT

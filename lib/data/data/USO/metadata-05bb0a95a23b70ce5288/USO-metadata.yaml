@@ -1,0 +1,12 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: 05bb0a95a23b70ce5288
+benchmark_asset: BNO
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: USO invests primarily in futures contracts for light, sweet crude oil,
+  other types of crude oil, diesel-heating oil, gasoline, natural gas, and other petroleum-based
+  fuels.
+morningstar_rating: 3.0
+name: United States Oil Fund
+ticker: USO

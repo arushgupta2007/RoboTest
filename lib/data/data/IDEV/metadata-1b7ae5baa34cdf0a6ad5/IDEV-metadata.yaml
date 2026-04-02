@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- international_equity
+asset_hash: 1b7ae5baa34cdf0a6ad5
+benchmark_asset: VEA
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund generally will invest at least 80% of its assets in the component
+  securities of its underlying index and in investments that have economic characteristics
+  that are substantially identical to the component securities of its underlying index.
+  The underlying index is free float adjusted, market cap weighted, and is designed
+  to measure large-, mid- and small-capitalization equity market performance and includes
+  stocks from North America, Europe, Australasia and the Far East.
+morningstar_rating: 4.0
+name: iShares Core MSCI International
+ticker: IDEV

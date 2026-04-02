@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- long_term_bond
+asset_hash: 487a81b95e5455945e61
+benchmark_asset: VGLT
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund generally invests substantially all, but at least 80%, of its
+  total assets in the securities comprising the index and in securities that the Adviser
+  determines have economic characteristics that are substantially identical to the
+  economic characteristics of the securities that comprise the index. The index is
+  designed to measure the performance of U.S. corporate bonds that have a maturity
+  of greater than or equal to 10 years.
+morningstar_rating: 4.0
+name: State Street SPDR Portfolio Lon
+ticker: SPLB

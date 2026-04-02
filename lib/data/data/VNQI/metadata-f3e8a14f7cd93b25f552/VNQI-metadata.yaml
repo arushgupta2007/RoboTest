@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- reit
+asset_hash: f3e8a14f7cd93b25f552
+benchmark_asset: REET
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund employs an indexing investment approach designed to track the
+  performance of the index, a float-adjusted, market-capitalization-weighted index
+  that measures the equity market performance of international real estate stocks
+  in both developed and emerging markets. The index is composed of stocks of publicly
+  traded equity real estate investment trusts (known as REITs) and certain real estate
+  management and development companies (REMDs).
+morningstar_rating: 3.0
+name: Vanguard Global ex-U.S. Real Es
+ticker: VNQI

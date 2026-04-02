@@ -1,0 +1,11 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- uninvestable
+asset_hash: null
+benchmark_asset: DTB3
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- fred
+description: data source (https://www.federalreserve.gov/apps/ContactUs/feedback.aspx?refurl=/releases/h15/%).
+  For questions on FRED functionality, please contact us here (https://fred.stlouisfed.org/contactus/).</p>
+morningstar_rating: 3.0
+name: 3-Month Treasury Bill Secondary Market Rate, Discount Basis
+ticker: DTB3

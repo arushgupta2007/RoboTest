@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- small_cap_equity
+asset_hash: 2065d6ebb4b042cad818
+benchmark_asset: VB
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: To pursue its goal, the fund generally invests in stocks that are included
+  in the index. The index includes the small-cap portion of the Dow Jones U.S. Total
+  Stock Market Index actually available to investors in the marketplace. The Dow Jones
+  U.S. Small-Cap Total Stock Market Index includes the components ranked 751-2500
+  by full market capitalization. The index is a float-adjusted market capitalization
+  weighted index. The fund will invest at least 90% of its net assets in these stocks.
+morningstar_rating: 3.0
+name: Schwab U.S. Small-Cap ETF
+ticker: SCHA

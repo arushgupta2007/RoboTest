@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- low_vol_equity
+asset_hash: 6a4aceaf44179b3d6483
+benchmark_asset: VTI
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund generally invests substantially all, but at least 80%, of its
+  total assets in the securities comprising the index. The index is designed to measure
+  the performance of the stocks of U.S. large capitalization companies that exhibit
+  low volatility. Volatility is a statistical measurement of the magnitude of movements
+  in a stock's price over time.
+morningstar_rating: 2.0
+name: 'State Street SPDR US Large Cap '
+ticker: LGLV

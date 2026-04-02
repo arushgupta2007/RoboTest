@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- high_yield_bond
+asset_hash: 0b04f5fa8c69cafe54b8
+benchmark_asset: SPHY
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund will invest at least 80% of its assets in the component securities
+  of the underlying index and it will invest at least 90% of its assets in fixed income
+  securities of the types included in the underlying index that BFA believes will
+  help the fund track the underlying index. The underlying index is designed to provide
+  a broad representation of the U.S. dollar-denominated high yield corporate bond
+  market.
+morningstar_rating: 3.0
+name: iShares Broad USD High Yield Co
+ticker: USHY

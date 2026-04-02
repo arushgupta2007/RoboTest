@@ -1,0 +1,13 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- reit
+asset_hash: 03bbb4fee44abe644562
+benchmark_asset: VNQ
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund will normally invest at least 90% of its net assets (including
+  investment borrowings) in the securities that comprise the index. The index seeks
+  to measure the performance of publicly-traded REITs domiciled in the United States
+  that meet certain eligibility requirements.
+morningstar_rating: 4.0
+name: First Trust S&P REIT Index Fund
+ticker: FRI

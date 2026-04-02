@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- long_term_bond
+asset_hash: 5f623864ad07a6f8a421
+benchmark_asset: SPLB
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund employs an indexing investment approach designed to track the
+  performance of the Bloomberg U.S. 10+ Year Corporate Bond Index. This index includes
+  U.S. dollar-denominated, investment-grade, fixed-rate, taxable securities issued
+  by U.S. and non-U.S. industrial, utility, and financial companies, with maturities
+  greater than 10 years. Under normal circumstances, at least 80% of the fund's assets
+  will be invested in bonds included in the index.
+morningstar_rating: 4.0
+name: Vanguard Long-Term Corporate Bo
+ticker: VCLT

@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_term_bond
+asset_hash: 331e5dc9d88f6a3c8bac
+benchmark_asset: VGIT
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund will invest at least 80% of its assets in the component securities
+  of the index, and it will invest at least 90% of its assets in fixed income securities
+  of the types included in the index that the advisor believes will help the fund
+  track the index. The index measures the performance of U.S. dollar-denominated U.S.
+  Treasury bonds, government-related bonds and investment-grade U.S. corporate bonds
+  that have a remaining maturity of greater than one year and less than ten years.
+morningstar_rating: 2.0
+name: iShares Intermediate Government
+ticker: GVI

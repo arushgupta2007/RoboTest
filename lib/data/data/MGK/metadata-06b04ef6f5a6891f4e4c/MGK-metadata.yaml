@@ -1,0 +1,16 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: 06b04ef6f5a6891f4e4c
+benchmark_asset: VUG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund employs an indexing investment approach designed to track the
+  performance of the index. The index is a float-adjusted, market-capitalization-weighted
+  index designed to measure equity market performance of mega-capitalization growth
+  stocks in the United States. The Advisor attempts to replicate the target index
+  by investing all, or substantially all, of its assets in the stocks that make up
+  the index, holding each stock in approximately the same proportion as its weighting
+  in the index. The fund is non-diversified.
+morningstar_rating: 3.0
+name: Vanguard Mega Cap Growth ETF
+ticker: MGK

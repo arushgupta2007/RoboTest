@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: 2ade58c06169dd017de9
+benchmark_asset: DBC
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The Trust holds gold bars and from time to time, issues Baskets in exchange\
+  \ for deposits of gold and distributes gold in connection with redemptions of Baskets.\
+  \ The investment objective of the Trust is for the Shares to reflect the performance\
+  \ of the price of gold bullion, less the Trust\u2019s expenses. The Sponsor believes\
+  \ that, for many investors, the Shares represent a cost-effective investment in\
+  \ gold."
+morningstar_rating: 5.0
+name: SPDR Gold Shares
+ticker: GLD

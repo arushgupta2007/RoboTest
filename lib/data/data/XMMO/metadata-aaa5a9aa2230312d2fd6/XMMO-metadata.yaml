@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_cap_equity
+asset_hash: aaa5a9aa2230312d2fd6
+benchmark_asset: IJH
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The fund generally will invest at least 90% of its total assets in securities\
+  \ that comprise the underlying index. Strictly in accordance with its guidelines\
+  \ and mandated procedures, the index provider compiles, maintains and calculates\
+  \ the underlying index, which is composed of constituents of the S&P MidCap 400\xAE\
+  \ Index that have the highest \"momentum score.\""
+morningstar_rating: 5.0
+name: Invesco S&P MidCap Momentum ETF
+ticker: XMMO

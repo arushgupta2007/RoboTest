@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- international_equity
+asset_hash: d438623807046f206fa8
+benchmark_asset: IEMG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund generally will invest at least 80% of its assets in the component
+  securities of its underlying index and in investments that have economic characteristics
+  that are substantially identical to the component securities of its underlying index.
+  The index is designed to measure equity market performance in the global emerging
+  markets. The underlying index includes large- and mid-capitalization companies and
+  may change over time.
+morningstar_rating: 3.0
+name: iShares MSCI Emerging Index Fun
+ticker: EEM

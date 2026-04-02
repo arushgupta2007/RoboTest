@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- reit
+asset_hash: a355759a7c722ba2b6d3
+benchmark_asset: VNQ
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund seeks to track the investment results of the Dow Jones U.S.
+  Real Estate Capped Index, which measures the performance of the real estate sector
+  of the U.S. equity market, as defined by the "index provider". It generally invests
+  at least 80% of its assets in the component securities of its underlying index and
+  in investments that have economic characteristics that are substantially identical
+  to the component securities of its underlying index.
+morningstar_rating: 3.0
+name: iShares U.S. Real Estate ETF
+ticker: IYR

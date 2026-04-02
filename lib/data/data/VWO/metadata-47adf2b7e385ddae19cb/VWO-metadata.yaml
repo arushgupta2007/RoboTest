@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- international_equity
+asset_hash: 47adf2b7e385ddae19cb
+benchmark_asset: IEMG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The index measures the investment return of stocks issued by companies
+  located in emerging market countries. The fund employs an indexing investment approach
+  designed to track the performance of the FTSE Emerging Markets All Cap China A Inclusion
+  Index. It invests by sampling the index, meaning that it holds a broadly diversified
+  collection of securities that, in the aggregate, approximates the index in terms
+  of key characteristics.
+morningstar_rating: 3.0
+name: 'Vanguard FTSE Emerging Markets '
+ticker: VWO

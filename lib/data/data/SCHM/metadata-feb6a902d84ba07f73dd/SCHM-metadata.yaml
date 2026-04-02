@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_cap_equity
+asset_hash: feb6a902d84ba07f73dd
+benchmark_asset: VO
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The index includes the mid-cap portion of the Dow Jones U.S. Total Stock
+  Market Index actually available to investors in the marketplace. The Dow Jones U.S.
+  Mid-Cap Total Stock Market Index includes the components ranked 501-1000 by full
+  market capitalization. The index is a float-adjusted market capitalization weighted
+  index. The fund will invest at least 90% of its net assets in securities included
+  in the index.
+morningstar_rating: 3.0
+name: Schwab U.S. Mid Cap ETF
+ticker: SCHM

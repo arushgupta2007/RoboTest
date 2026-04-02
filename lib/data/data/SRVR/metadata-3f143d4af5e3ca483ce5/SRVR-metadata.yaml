@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- reit
+asset_hash: 3f143d4af5e3ca483ce5
+benchmark_asset: VNQ
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The advisor employs a \u201Cpassive management\u201D (or indexing) investment\
+  \ approach designed to track the total return performance, before fees and expenses,\
+  \ of the index. The index is generally composed of equity securities of developed\
+  \ markets companies that derive at least 85% of their earnings or revenues from\
+  \ real estate operations in the data and infrastructure real estate sectors (\u201C\
+  Eligible Companies\u201D)."
+morningstar_rating: 1.0
+name: Pacer Data & Infrastructure Rea
+ticker: SRVR

@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- long_term_bond
+asset_hash: 6c8b6793cecdfde34369
+benchmark_asset: ZROZ
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The advisor employs an indexing investment approach designed to track
+  the performance of the Bloomberg U.S. Treasury STRIPS 20-30 Year Equal Par Bond
+  Index. This index includes zero-coupon U.S. Treasury securities (Treasury STRIPS),
+  which are backed by the full faith and credit of the U.S. government, with maturities
+  ranging from 20 to 30 years. The fund invests by sampling the index. At least 80%
+  of it's assets will be invested in U.S. Treasury securities held in the index.
+morningstar_rating: 1.0
+name: Vanguard Extended Duration Trea
+ticker: EDV

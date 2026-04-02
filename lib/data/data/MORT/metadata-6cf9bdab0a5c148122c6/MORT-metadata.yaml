@@ -1,0 +1,12 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- reit
+asset_hash: 6cf9bdab0a5c148122c6
+benchmark_asset: MBB
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund normally invests at least 80% of its total assets in securities
+  that comprise the fund's benchmark index. The Mortgage REITs Index may include small-,
+  medium- and large-capitalization companies. The fund is non-diversified.
+morningstar_rating: 1.0
+name: VanEck Mortgage REIT Income ETF
+ticker: MORT

@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- short_term_bond
+asset_hash: e446f09666d44509101f
+benchmark_asset: ISTB
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: This index includes all medium and larger issues of U.S. government,
+  investment-grade corporate, and investment-grade international dollar-denominated
+  bonds that have maturities between 1 and 5 years and are publicly issued. All of
+  the fund's investments will be selected through the sampling process, and at least
+  80% of its assets will be invested in bonds held in the index.
+morningstar_rating: 2.0
+name: Vanguard Short-Term Bond ETF
+ticker: BSV

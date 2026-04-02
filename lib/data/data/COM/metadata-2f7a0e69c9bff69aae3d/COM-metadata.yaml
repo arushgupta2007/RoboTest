@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: 2f7a0e69c9bff69aae3d
+benchmark_asset: PDBC
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The index is a rules-based index that attempts to capture upward trends\
+  \ in the commodity markets while minimizing risk during downtrends by tracking a\
+  \ portfolio of commodity futures contracts. The index uses a quantitative methodology\
+  \ to track a diversified portfolio of 12 different commodity futures contracts,\
+  \ or \u201Ccomponents.\u201D The fund generally will not invest directly in the\
+  \ 12 commodity futures contracts that comprise the index. The fund is non-diversified."
+morningstar_rating: 3.0
+name: Direxion Auspice Broad Commodit
+ticker: COM

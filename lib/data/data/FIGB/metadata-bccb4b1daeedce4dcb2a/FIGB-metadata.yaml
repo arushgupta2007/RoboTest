@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_term_bond
+asset_hash: bccb4b1daeedce4dcb2a
+benchmark_asset: AGG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund normally invests at least 80% of assets in investment-grade
+  debt securities (those of medium and high quality) of all types and repurchase agreements
+  for those securities. The adviser allocates assets across different market sectors
+  and maturities. It invests in domestic and foreign issuers. The adviser analyzes
+  the credit quality of the issuer, security-specific features, current and potential
+  future valuation, and trading opportunities to select investments.
+morningstar_rating: 3.0
+name: 'Fidelity Investment Grade Bond '
+ticker: FIGB

@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- uninvestable
+asset_hash: null
+benchmark_asset: DGS3MO
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- fred
+description: H.15 Statistical Release notes (https://www.federalreserve.gov/releases/h15/default.htm)
+  and the Treasury Yield Curve Methodology (https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology).  For
+  questions on the data, please contact the data source (https://www.federalreserve.gov/apps/ContactUs/feedback.aspx?refurl=/releases/h15/%).
+  For questions on FRED functionality, please contact us here (https://fred.stlouisfed.org/contactus/).</p>
+morningstar_rating: 3.0
+name: Market Yield on U.S. Treasury Securities at 3-Month Constant Maturity, Quoted
+  on an Investment Basis
+ticker: DGS3MO

@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: 688c2a603de91f4b8a8d
+benchmark_asset: VOO
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The index measures the performance of the large-capitalization sector
+  of the U.S. equity market, as determined by SPDJI. The fund generally will invest
+  at least 80% of its assets in the component securities of its index and in investments
+  that have economic characteristics that are substantially identical to the component
+  securities of its index and may invest up to 20% of its assets in certain futures,
+  options and swap contracts, cash and cash equivalents.
+morningstar_rating: 4.0
+name: iShares Core S&P 500 ETF
+ticker: IVV

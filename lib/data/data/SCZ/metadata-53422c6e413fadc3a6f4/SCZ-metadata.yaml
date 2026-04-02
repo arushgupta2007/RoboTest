@@ -1,0 +1,13 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- international_equity
+asset_hash: 53422c6e413fadc3a6f4
+benchmark_asset: VEA
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund generally will invest at least 80% of its assets in the component
+  securities of the underlying index and in investments that have economic characteristics
+  that are substantially identical to the component securities of the underlying index.
+  The index represents the small-capitalization segment of the MSCI EAFE IMI Index.
+morningstar_rating: 2.0
+name: iShares MSCI EAFE Small-Cap ETF
+ticker: SCZ

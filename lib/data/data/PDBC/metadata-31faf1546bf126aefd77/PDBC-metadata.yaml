@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: 31faf1546bf126aefd77
+benchmark_asset: GSG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund is an actively managed exchange-traded fund ("ETF") that seeks
+  to achieve its investment objective by investing in a combination of financial instruments
+  that are economically linked to the world's most heavily traded commodities. Commodities
+  are assets that have tangible properties, such as oil, agricultural produce or raw
+  metals.
+morningstar_rating: 3.0
+name: Invesco Optimum Yield Diversifi
+ticker: PDBC

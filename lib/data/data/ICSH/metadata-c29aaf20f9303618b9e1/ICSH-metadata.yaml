@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- short_term_bond
+asset_hash: c29aaf20f9303618b9e1
+benchmark_asset: SHV
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund seeks to achieve its investment objective by investing, under
+  normal circumstances, at least 80% of its net assets in a portfolio of U.S. dollar-denominated
+  investment-grade fixed- and floating-rate debt securities that are rated BBB- or
+  higher by S&P Global Ratings and/or Fitch Ratings, Inc. ("Fitch"), or Baa3 or higher
+  by Moody's Investors Service, Inc. ("Moody's"), or, if unrated, determined by the
+  fund's management team to be of equivalent quality.
+morningstar_rating: 3.0
+name: iShares Ultra Short Duration Bo
+ticker: ICSH

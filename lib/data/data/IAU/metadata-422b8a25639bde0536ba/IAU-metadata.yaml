@@ -1,0 +1,17 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: 422b8a25639bde0536ba
+benchmark_asset: GLD
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The Trust seeks to reflect such performance before payment of the Trust\u2019\
+  s expenses and liabilities. It is not actively managed. The Trust does not engage\
+  \ in any activities designed to obtain a profit from, or to ameliorate losses caused\
+  \ by, changes in the price of gold. The advisor intends to constitute a simple and\
+  \ cost-effective means of making an investment similar to an investment in gold.\
+  \ An investment in physical gold requires expensive and sometimes complicated arrangements\
+  \ in connection with the assay, transportation, warehousing and insurance of the\
+  \ metal."
+morningstar_rating: 3.0
+name: iShares Gold Trust Shares
+ticker: IAU

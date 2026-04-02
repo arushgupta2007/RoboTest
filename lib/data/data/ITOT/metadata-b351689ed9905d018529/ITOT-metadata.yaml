@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: b351689ed9905d018529
+benchmark_asset: VTI
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The index consists of all U.S. common equities listed on the NYSE, the
+  NASDAQ Global Select Market, the NASDAQ Select Market, the NASDAQ Capital Market,
+  Cboe BZX, Cboe BYX, Cboe EDGA and Cboe EDGX, Inc. The fund generally will invest
+  at least 80% of its assets in the component securities of its underlying index and
+  may invest up to 20% of its assets in certain futures, options and swap contracts,
+  cash and cash equivalents.
+morningstar_rating: 3.0
+name: iShares Core S&P Total U.S. Sto
+ticker: ITOT

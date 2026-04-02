@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- small_cap_equity
+asset_hash: 5ed74582e044c64fd4b4
+benchmark_asset: IWM
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The index measures the performance of the small-capitalization sector
+  of the U.S. equity market, as determined by SPDJI. The fund generally will invest
+  at least 80% of its assets in the component securities of its index and in investments
+  that have economic characteristics that are substantially identical to the component
+  securities of its index and may invest up to 20% of its assets in certain futures,
+  options and swap contracts, cash and cash equivalents.
+morningstar_rating: 3.0
+name: iShares Core S&P Small-Cap ETF
+ticker: IJR

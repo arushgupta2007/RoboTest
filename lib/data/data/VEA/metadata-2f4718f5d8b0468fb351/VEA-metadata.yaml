@@ -1,0 +1,16 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- international_equity
+asset_hash: 2f4718f5d8b0468fb351
+benchmark_asset: IEFA
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund employs an indexing investment approach designed to track the
+  performance of the FTSE Developed All Cap ex U.S. Index, a market-capitalization-weighted
+  index that is made up of approximately 3,957 common stocks of large-, mid-, and
+  small-cap companies located in Canada and the major markets of Europe and the Pacific
+  region. The Advisor attempts to replicate the target index by investing all, or
+  substantially all, of its assets in the stocks that make up the index, holding each
+  stock in approximately the same proportion as its weighting in the index.
+morningstar_rating: 4.0
+name: Vanguard FTSE Developed Markets
+ticker: VEA

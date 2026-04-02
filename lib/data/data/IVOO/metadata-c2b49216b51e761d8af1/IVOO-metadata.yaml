@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_cap_equity
+asset_hash: c2b49216b51e761d8af1
+benchmark_asset: IJH
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund employs an indexing investment approach designed to track the
+  performance of the index. The index measures the performance of mid-size companies
+  in the United States. The advisor attempts to replicate the target index by investing
+  all, or substantially all, of its assets in the stocks that make up the index, holding
+  each stock in approximately the same proportion as its weighting in the index.
+morningstar_rating: 3.0
+name: Vanguard S&P Mid-Cap 400 ETF
+ticker: IVOO

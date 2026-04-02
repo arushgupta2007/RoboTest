@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: c518ab0a21a7d17ad6a2
+benchmark_asset: VUG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: To pursue its goal, the fund generally invests in stocks that are included
+  in the Dow Jones U.S. Large-Cap Growth Total Stock Market Index. The index includes
+  the large-cap growth portion of the Dow Jones U.S. Total Stock Market Index actually
+  available to investors in the marketplace. The Dow Jones U.S. Large-Cap Growth Total
+  Stock Market Index includes the components ranked 1-750 by full market capitalization
+  and that are classified as "growth" based on a number of factors.
+morningstar_rating: 4.0
+name: Schwab U.S. Large-Cap Growth ET
+ticker: SCHG

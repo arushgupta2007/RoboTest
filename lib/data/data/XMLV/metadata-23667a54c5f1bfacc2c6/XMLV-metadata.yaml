@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- low_vol_equity
+asset_hash: 23667a54c5f1bfacc2c6
+benchmark_asset: IJH
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The fund generally will invest at least 90% of its total assets in the\
+  \ securities that comprise the underlying index. Strictly in accordance with its\
+  \ guidelines and mandated procedures, S&P Dow Jones Indices LLC compiles, maintains\
+  \ and calculates the index, which is designed to measure the performance of a subset\
+  \ of approximately 80 securities in the S&P MidCap 400 \xAE Index that have the\
+  \ lowest realized volatility over the past 12 months."
+morningstar_rating: 4.0
+name: Invesco S&P MidCap Low Volatili
+ticker: XMLV

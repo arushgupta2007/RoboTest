@@ -1,0 +1,12 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: d0a6bce0f6d470fda86d
+benchmark_asset: SPY
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The Trust\u2019s Portfolio consists of substantially all of the component\
+  \ common stocks that comprise the DJIA, which are weighted in accordance with the\
+  \ terms of the Trust Agreement."
+morningstar_rating: 3.0
+name: State Street SPDR Dow Jones Ind
+ticker: DIA

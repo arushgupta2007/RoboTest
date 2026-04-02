@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- international_equity
+asset_hash: fa21a083f48094684824
+benchmark_asset: VXUS
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund invests primarily in stocks of larger, well-established companies
+  domiciled outside the United States, including in emerging markets and developing
+  countries, that the investment adviser believes have the potential for growth and/or
+  to pay dividends. Under normal market conditions, the fund will invest at least
+  80% of its net assets in common stocks and other equity-type securities. The fund
+  is non-diversified.
+morningstar_rating: 4.0
+name: Capital Group International Cor
+ticker: CGIC

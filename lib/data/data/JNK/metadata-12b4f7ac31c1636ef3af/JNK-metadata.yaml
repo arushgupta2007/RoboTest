@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- high_yield_bond
+asset_hash: 12b4f7ac31c1636ef3af
+benchmark_asset: HYG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund generally invests substantially all, but at least 80%, of its
+  total assets in the securities comprising the index and in securities that the Adviser
+  determines have economic characteristics that are substantially identical to the
+  economic characteristics of the securities that comprise the index. The index is
+  designed to measure the performance of publicly issued U.S. dollar denominated high
+  yield corporate bonds with above-average liquidity. -null-.
+morningstar_rating: 3.0
+name: State Street SPDR Bloomberg Hig
+ticker: JNK

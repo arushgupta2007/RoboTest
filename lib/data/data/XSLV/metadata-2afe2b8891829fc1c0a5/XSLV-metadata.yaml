@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- low_vol_equity
+asset_hash: 2afe2b8891829fc1c0a5
+benchmark_asset: IJR
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The fund generally will invest at least 90% of its total assets in the\
+  \ securities that comprise the index. Strictly in accordance with its guidelines\
+  \ and mandated procedures, S&P Dow Jones Indices LLC compiles, maintains and calculates\
+  \ the index, which is designed to measure the performance of approximately 120 securities\
+  \ in the S&P SmallCap 600 \xAE Index that historically have exhibited the least\
+  \ volatility over the past 12 months as determined by the index provider."
+morningstar_rating: 1.0
+name: Invesco S&P SmallCap Low Volati
+ticker: XSLV

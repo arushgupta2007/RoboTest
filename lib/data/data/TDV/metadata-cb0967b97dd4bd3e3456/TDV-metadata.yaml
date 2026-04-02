@@ -1,0 +1,13 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- low_vol_equity
+asset_hash: cb0967b97dd4bd3e3456
+benchmark_asset: NOBL
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund invests in financial instruments that ProShare Advisors believes,
+  in combination, should track the performance of the index. The index is designed
+  to measure the performance of U.S.-listed and domiciled technology companies that
+  have consistently increased dividends each year for at least 7 years. It is non-diversified.
+morningstar_rating: 4.0
+name: ProShares S&P Technology Divide
+ticker: TDV

@@ -1,0 +1,11 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: c33bba94c637f0b1c71d
+benchmark_asset: GLD
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund is designed for investors who want a cost-effective and convenient
+  way to invest in palladium with minimal credit risk.
+morningstar_rating: 3.0
+name: abrdn Physical Palladium Shares
+ticker: PALL

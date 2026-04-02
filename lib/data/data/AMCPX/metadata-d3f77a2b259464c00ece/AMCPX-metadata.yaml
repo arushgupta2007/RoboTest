@@ -1,0 +1,13 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: d3f77a2b259464c00ece
+benchmark_asset: SPY
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund invests primarily in common stocks of U.S. companies that have
+  solid long-term growth records and the potential for good future growth. The basic
+  investment philosophy of the investment adviser is to seek to invest in attractively
+  valued companies that, in its opinion, represent good, long-term investment opportunities.
+morningstar_rating: 2.0
+name: AMCAP Fund, Class A Shares A
+ticker: AMCPX

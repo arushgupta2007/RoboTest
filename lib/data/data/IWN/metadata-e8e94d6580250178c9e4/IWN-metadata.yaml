@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- small_cap_equity
+asset_hash: e8e94d6580250178c9e4
+benchmark_asset: VBR
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund generally will invest at least 80% of its assets in the component
+  securities of its underlying index and may invest up to 20% of its assets in certain
+  futures,options and swap contracts, cash and cash equivalents, including shares
+  of money market funds advised by BFA or its affiliates, as well as in securities
+  not included in the underlying index, but which BFA believes will help the fund
+  track the underlying index.
+morningstar_rating: 3.0
+name: iShares Russell 2000 Value ETF
+ticker: IWN

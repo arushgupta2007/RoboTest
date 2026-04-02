@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- international_equity
+asset_hash: 9d9ed8e486e335b61a32
+benchmark_asset: VEA
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund generally will invest at least 80% of its assets in the component
+  securities of its underlying index and in investments that have economic characteristics
+  that are substantially identical to the component securities of its underlying index.
+  The index is designed to measure large-, mid- and small-capitalization equity market
+  performance and includes stocks from Europe, Australasia and the Far East.
+morningstar_rating: 3.0
+name: iShares Core MSCI EAFE ETF
+ticker: IEFA

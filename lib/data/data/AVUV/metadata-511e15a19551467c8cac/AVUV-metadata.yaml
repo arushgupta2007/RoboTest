@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- small_cap_equity
+asset_hash: 511e15a19551467c8cac
+benchmark_asset: IWN
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund invests primarily in a diverse group of U.S. small cap companies
+  across market sectors and industry groups. Under normal market conditions, it will
+  invest at least 80% of its assets in securities of small capitalization companies
+  located in the United States. The fund also may invest in derivative instruments
+  such as futures contracts, currency forwards, and swap agreements.
+morningstar_rating: 5.0
+name: Avantis U.S. Small Cap Value ET
+ticker: AVUV

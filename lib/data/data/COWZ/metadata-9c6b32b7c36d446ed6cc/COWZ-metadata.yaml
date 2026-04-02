@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: 9c6b32b7c36d446ed6cc
+benchmark_asset: VTV
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: Under normal circumstances, at least 80% of the fund's total assets (exclusive
+  of collateral held from securities lending) will be invested in the component securities
+  of the index. The index uses an objective, rules-based methodology to provide exposure
+  to large and mid-capitalization U.S. companies with high free cash flow yields.
+  Companies with high free cash flow yields are commonly referred to as "cash cows".
+morningstar_rating: 4.0
+name: Pacer US Cash Cows 100 ETF
+ticker: COWZ

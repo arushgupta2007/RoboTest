@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- small_cap_equity
+asset_hash: 2a7465795fdb1635d660
+benchmark_asset: VTI
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund generally invests at least 80% of its assets in the component
+  securities of its underlying index and in investments that have economic characteristics
+  that are substantially identical to the component securities of its underlying index
+  (i.e., depositary receipts representing securities of the underlying index) and
+  may invest up to 20% of its assets in certain futures, options and swap contracts,
+  cash and cash equivalents.
+morningstar_rating: 2.0
+name: iShares Russell 2000 ETF
+ticker: IWM

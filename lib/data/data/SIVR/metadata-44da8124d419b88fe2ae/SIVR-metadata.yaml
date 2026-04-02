@@ -1,0 +1,16 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: 44da8124d419b88fe2ae
+benchmark_asset: GLD
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The shares are intended to constitute a simple and cost-effective means
+  of making an investment similar to an investment in silver. An investment in physical
+  silver requires expensive and sometimes complicated arrangements in connection with
+  the assay, transportation, warehousing and insurance of the metal. Although the
+  shares are not the exact equivalent of an investment in silver, they provide investors
+  with an alternative that allows a level of participation in the silver market through
+  the securities market.
+morningstar_rating: 3.0
+name: abrdn Physical Silver Shares ET
+ticker: SIVR

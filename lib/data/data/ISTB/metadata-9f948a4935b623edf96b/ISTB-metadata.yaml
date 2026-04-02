@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- short_term_bond
+asset_hash: 9f948a4935b623edf96b
+benchmark_asset: BSV
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund will invest at least 80% of its assets in the component securities
+  of the index and TBA transactions that have economic characteristics that are substantially
+  identical to the economic characteristics of the component securities of the index
+  and it will invest at least 90% of its assets in fixed income securities of the
+  types included in the index.
+morningstar_rating: 3.0
+name: 'iShares Core 1-5 Year USD Bond '
+ticker: ISTB

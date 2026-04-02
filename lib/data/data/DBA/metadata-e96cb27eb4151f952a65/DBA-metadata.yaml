@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: e96cb27eb4151f952a65
+benchmark_asset: DBC
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The fund invests in a portfolio of exchange-traded futures on the index\
+  \ Commodities (\u201CIndex Contracts\u201D), which consist of Corn, Soybeans, Wheat,\
+  \ Kansas City Wheat, Sugar, Cocoa, Coffee, Cotton, Live Cattle, Feeder Cattle, and\
+  \ Lean Hogs. The index is composed of notional amounts of each Index Commodity.\
+  \ The sponsor of the index is Deutsche Bank Securities, Inc. (the \u201CIndex Sponsor\u201D\
+  \ or \u201CDBSI\u201D)."
+morningstar_rating: 4.0
+name: Invesco DB Agriculture Fund
+ticker: DBA

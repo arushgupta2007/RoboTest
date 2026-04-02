@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- reit
+asset_hash: 83bec92514913879a915
+benchmark_asset: AGG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund will invest at least 80% of its assets in the component securities
+  of the underlying index and TBAs that have economic characteristics that are substantially
+  identical to the economic characteristics of the component securities of the index,
+  and the fund will invest at least 90% of its assets in fixed income securities of
+  the types included in the underlying index that BFA believes will help the fund
+  track the index.
+morningstar_rating: 1.0
+name: iShares MBS ETF
+ticker: MBB

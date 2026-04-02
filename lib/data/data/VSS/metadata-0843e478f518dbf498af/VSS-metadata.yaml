@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- international_equity
+asset_hash: 0843e478f518dbf498af
+benchmark_asset: SCZ
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The fund employs an indexing investment approach designed to track the\
+  \ performance of the FTSE Global Small Cap ex U.S. Index (the \u201CTarget Index\u201D\
+  ), a float-adjusted, market-capitalization-weighted index designed to measure equity\
+  \ market performance of international small-capitalization stocks. Under normal\
+  \ circumstances, it invests at least 80% of its net assets, plus the amount of any\
+  \ borrowings for investment purposes, in the stocks that make up the Target Index."
+morningstar_rating: 3.0
+name: Vanguard FTSE All-Wld ex-US SmC
+ticker: VSS

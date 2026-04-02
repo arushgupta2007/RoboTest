@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- uninvestable
+asset_hash: null
+benchmark_asset: AOM
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund is a fund of funds and seeks its investment objective by investing
+  primarily in underlying funds that themselves seek investment results corresponding
+  to their own respective underlying indexes. It generally will invest at least 80%
+  of its assets in the component securities of the underlying index. The index measures
+  the performance of the S&P Dow Jones Indices LLC proprietary allocation model.
+morningstar_rating: 3.0
+name: iShares Core 40/60 Moderate All
+ticker: AOM

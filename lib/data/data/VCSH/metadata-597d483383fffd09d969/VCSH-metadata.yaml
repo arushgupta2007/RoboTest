@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- short_term_bond
+asset_hash: 597d483383fffd09d969
+benchmark_asset: IGSB
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund employs an indexing investment approach designed to track the
+  performance of the Bloomberg U.S. 1-5 Year Corporate Bond Index. This index includes
+  U.S. dollar-denominated, investment-grade, fixed-rate, taxable securities issued
+  by U.S. and non-U.S. industrial, utility, and financial companies, with maturities
+  between 1 and 5 years. Under normal circumstances, at least 80% of the fund's assets
+  will be invested in bonds included in the index.
+morningstar_rating: 4.0
+name: Vanguard Short-Term Corporate B
+ticker: VCSH

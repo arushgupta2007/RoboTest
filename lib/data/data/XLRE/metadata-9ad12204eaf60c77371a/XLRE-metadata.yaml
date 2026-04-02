@@ -1,0 +1,13 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- reit
+asset_hash: 9ad12204eaf60c77371a
+benchmark_asset: IYR
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "Under normal market conditions, the fund generally invests substantially\
+  \ all, but at least 95%, of its total assets in the securities comprising the index.\
+  \ The index includes companies that have been identified as Real Estate companies\
+  \ by the Global Industry Classification Standard (GICS\xAE). The fund is non-diversified."
+morningstar_rating: 4.0
+name: State Street Real Estate Select
+ticker: XLRE

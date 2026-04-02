@@ -1,0 +1,16 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- international_equity
+asset_hash: a34834ce7557f5e3904c
+benchmark_asset: VEA
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The index is comprised of large and mid capitalization companies in developed
+  countries outside the United States, as defined by the index provider. The index
+  defines the large and mid capitalization universe as approximately the top 90% of
+  the eligible universe. The fund will invest at least 90% of its net assets in stocks,
+  including depositary receipts representing securities of the index; such depositary
+  receipts may be in the form of American Depositary Receipts, Global Depositary Receipts
+  and European Depositary Receipts.
+morningstar_rating: 4.0
+name: Schwab International Equity ETF
+ticker: SCHF

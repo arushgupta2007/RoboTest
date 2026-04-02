@@ -1,0 +1,16 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- short_term_bond
+asset_hash: e4a78a0389aa399f11ca
+benchmark_asset: MINT
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: Under normal circumstances, the fund seeks to achieve its investment
+  objective by investing at least 80% of its assets in investment grade, U.S. dollar
+  denominated short-term fixed, variable and floating rate debt. "Assets" means net
+  assets, plus the amount of borrowings for investment purposes. As part of its principal
+  investment strategy, it may invest in corporate securities, asset-backed securities,
+  mortgage-backed and mortgage-related securities, and high quality money market instruments
+  such as commercial paper and certificates of deposit.
+morningstar_rating: 3.0
+name: JPMorgan Ultra-Short Income ETF
+ticker: JPST

@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- reit
+asset_hash: 1658f1880f973b6f38ed
+benchmark_asset: VNQ
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The index excludes mortgage REITs, defined as REITs that lend money\
+  \ directly to real estate owners and/or operators or indirectly through the purchase\
+  \ of mortgages or mortgage-backed securities, and hybrid REITs, defined as REITs\
+  \ that participate both in equity and mortgage investing. It is the fund\u2019s\
+  \ policy that under normal circumstances it will invest at least 90% of its net\
+  \ assets in securities included in the index."
+morningstar_rating: 3.0
+name: Schwab U.S. REIT ETF
+ticker: SCHH

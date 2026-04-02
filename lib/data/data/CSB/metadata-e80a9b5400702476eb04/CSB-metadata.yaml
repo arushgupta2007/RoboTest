@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- small_cap_equity
+asset_hash: e80a9b5400702476eb04
+benchmark_asset: IJR
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund seeks to achieve its investment objective by investing, under
+  normal market conditions, at least 80% of its assets directly or indirectly in the
+  securities included in the Nasdaq Victory U.S. Small Cap High Dividend 100 Volatility
+  Weighted Index, an unmanaged, volatility weighted index maintained exclusively by
+  the index provider. The index identifies the 100 highest dividend yielding stocks
+  in the Nasdaq Victory U.S. Small Cap 500 Volatility Weighted Index.
+morningstar_rating: 3.0
+name: VictoryShares US Small Cap High
+ticker: CSB

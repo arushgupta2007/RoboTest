@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_term_bond
+asset_hash: 9e5366f344c27d81d052
+benchmark_asset: AGG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund will invest at least 90% of its net assets in securities included
+  in the index. The index is a broad-based benchmark measuring the performance of
+  the U.S. investment grade, taxable bond market, including U.S. Treasuries, government-related
+  and corporate bonds, mortgage pass-through securities, commercial mortgage-backed
+  securities, and asset-backed securities that are publicly available for sale in
+  the United States.
+morningstar_rating: 3.0
+name: Schwab US Aggregate Bond ETF
+ticker: SCHZ

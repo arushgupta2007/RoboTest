@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_term_bond
+asset_hash: 87a8931a9241f15661b9
+benchmark_asset: BND
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: As a matter of non-fundamental policy, the fund will ordinarily invest
+  at least 80% of its assets in bonds. The fund's average weighted maturity will ordinarily
+  range between five and twenty years. The balance of the fund's assets are not required
+  to meet any minimum quality rating although the fund will not, under normal circumstances,
+  invest more than 30% of its assets in below investment grade securities (or the
+  unrated equivalent).
+morningstar_rating: 4.0
+name: JPMorgan Core Plus Bond ETF
+ticker: JCPB

@@ -1,0 +1,13 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: 9445850f3ce2a510afb9
+benchmark_asset: DBA
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The fund seeks to achieve its investment objective by investing in Benchmark\
+  \ Component Futures Contracts. Under normal market conditions, the manager expects\
+  \ that 100% of the fund\u2019s assets will be invested in benchmark component futures\
+  \ contracts and in cash and cash equivalents."
+morningstar_rating: 3.0
+name: Teucrium Wheat Fund ETV
+ticker: WEAT

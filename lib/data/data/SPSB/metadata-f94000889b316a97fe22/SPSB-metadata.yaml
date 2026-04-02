@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- short_term_bond
+asset_hash: f94000889b316a97fe22
+benchmark_asset: BIL
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund generally invests substantially all, but at least 80%, of its
+  total assets in the securities comprising the index and in securities that the Adviser
+  determines have economic characteristics that are substantially identical to the
+  economic characteristics of the securities that comprise the index. The index is
+  designed to measure the performance of the short term U.S. corporate bond market.
+morningstar_rating: 3.0
+name: State Street SPDR Portfolio Sho
+ticker: SPSB

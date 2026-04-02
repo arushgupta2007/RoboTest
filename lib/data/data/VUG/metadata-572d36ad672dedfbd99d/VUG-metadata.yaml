@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: 572d36ad672dedfbd99d
+benchmark_asset: SPY
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund employs an indexing investment approach designed to track the
+  performance of the index, a broadly diversified index predominantly made up of growth
+  stocks of large U.S. companies. The advisor attempts to replicate the target index
+  by investing all, or substantially all, of its assets in the stocks that make up
+  the index, holding each stock in approximately the same proportion as its weighting
+  in the index.
+morningstar_rating: 4.0
+name: Vanguard Growth ETF
+ticker: VUG

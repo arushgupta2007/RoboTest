@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_term_bond
+asset_hash: c255033799d819051b66
+benchmark_asset: AGG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: Normally, the fund invests at least 80% of assets in debt securities
+  of all types and repurchase agreements for those securities. The manager uses the
+  Bloomberg U.S. Universal Bond Index as a guide in allocating assets across the investment-grade,
+  high yield, and emerging market asset classes. The fund invests up to 20% of assets
+  in lower-quality debt securities. It is managed to have similar overall interest
+  rate risk to the index.
+morningstar_rating: 4.0
+name: Fidelity Total Bond ETF
+ticker: FBND

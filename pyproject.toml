@@ -1,0 +1,31 @@
+[project]
+name = "roboadvisor-backend"
+version = "0.1.0"
+description = "A Python FAST API based Roboadvisor Backend"
+authors = []
+requires-python = ">=3.13"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "fastapi>=0.135.2",
+    "financedatabase>=2.1.0",
+    "fredapi>=0.5.2",
+    "greenlet>=3.3.2",
+    "numpy>=2.4.4",
+    "pandas>=3.0.1",
+    "peewee>=4.0.3",
+    "peewee-migrations>=0.1.5",
+    "pyyaml>=6.0.2",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.0",
+    "scipy>=1.15.2",
+    "structlog>=25.1.0",
+    "uvicorn>=0.42.0",
+    "yfinance>=1.2.0",
+    "pandas-market-calendars>=5.3.1.2",
+    "loguru>=0.7.3",
+    "streamlit>=1.56.0",
+    "plotly[express]>=6.6.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3.4", "pytest-asyncio>=0.25.3"]

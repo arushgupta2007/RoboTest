@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- short_term_bond
+asset_hash: c0b42cfeb4a0014e3b76
+benchmark_asset: BIL
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund invests at least 80% of its net assets in a diversified portfolio
+  of Fixed Income Instruments of varying maturities, which may be represented by forwards.
+  "Fixed Income Instruments" include bonds, debt securities and other similar instruments
+  issued by various U.S. and non-U.S. public- or private-sector entities. The average
+  portfolio duration of this fund will vary based on PIMCO's market forecasts and
+  will normally not exceed one year.
+morningstar_rating: 3.0
+name: PIMCO Enhanced Short Maturity A
+ticker: MINT

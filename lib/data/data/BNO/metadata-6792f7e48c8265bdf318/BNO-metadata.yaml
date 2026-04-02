@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: 6792f7e48c8265bdf318
+benchmark_asset: DBC
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The Benchmark Futures Contract is the futures contract on Brent crude
+  oil as traded on the Ice Futures Europe Exchange that is the near month contract
+  to expire, except when the near month contract is within two weeks of expiration,
+  in which case it will be measured by the futures contract that is the next month
+  contract to expire.
+morningstar_rating: 4.0
+name: United States Brent Oil Fund, L
+ticker: BNO

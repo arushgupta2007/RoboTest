@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- reit
+asset_hash: 2a09e711ab3c2df50b0d
+benchmark_asset: SCHH
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The advisor attempts to track the index by investing all, or substantially
+  all, of its assets-either directly or indirectly through a wholly owned subsidiary,
+  which is itself a registered investment company-in the stocks that make up the index,
+  holding each stock in approximately the same proportion as its weighting in the
+  index. The fund is non-diversified.
+morningstar_rating: 3.0
+name: Vanguard Real Estate ETF
+ticker: VNQ

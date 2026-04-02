@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_cap_equity
+asset_hash: 2ac9f8fc1808e4719802
+benchmark_asset: IWP
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund will invest at least 80% of its assets in the component securities
+  of its underlying index and in investments that have economic characteristics that
+  are substantially identical to the component securities of its underlying index.
+  The underlying index measures the performance of U.S. stocks issued by mid-capitalization
+  companies that have exhibited above-average "growth" characteristics as determined
+  by Morningstar, Inc.'s proprietary index methodology.
+morningstar_rating: 4.0
+name: iShares Morningstar Mid-Cap Gro
+ticker: IMCG

@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_cap_equity
+asset_hash: f9d5323221ea9dd3e403
+benchmark_asset: VO
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund employs an indexing investment approach designed to track the
+  performance of the CRSP US Mid Cap Growth Index, a broadly diversified index of
+  growth stocks of mid-size U.S. companies. The advisor attempts to replicate the
+  target index by investing all, or substantially all, of its assets in the stocks
+  that make up the index, holding each stock in approximately the same proportion
+  as its weighting in the index.
+morningstar_rating: 4.0
+name: Vanguard Mid-Cap Growth ETF
+ticker: VOT

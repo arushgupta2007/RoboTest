@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: 1af254b6a626f02bf7e4
+benchmark_asset: VIG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund invests in financial instruments that ProShare Advisors believes,
+  in combination, should track the performance of the index. The index is designed
+  to measure the performance of companies in the S&P 500 Index that have consistently
+  increased dividends each year for at least 25 years. Under normal circumstances,
+  it will invest at least 80% of its total assets in components of the index or in
+  instruments with similar economic characteristics.
+morningstar_rating: 2.0
+name: ProShares S&P 500 Dividend Aris
+ticker: NOBL

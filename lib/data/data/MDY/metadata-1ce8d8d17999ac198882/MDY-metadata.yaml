@@ -1,0 +1,13 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_cap_equity
+asset_hash: 1ce8d8d17999ac198882
+benchmark_asset: IJH
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The Trust seeks to achieve its investment objective by holding a portfolio\
+  \ of the common stocks that are included in the index (the \u201CPortfolio\u201D\
+  ), with the weight of each stock in the Portfolio substantially corresponding to\
+  \ the weight of such stock in the index."
+morningstar_rating: 3.0
+name: State Street SPDR S&P MIDCAP 40
+ticker: MDY

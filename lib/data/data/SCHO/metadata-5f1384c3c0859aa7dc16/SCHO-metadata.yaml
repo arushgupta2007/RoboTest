@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- short_term_bond
+asset_hash: 5f1384c3c0859aa7dc16
+benchmark_asset: VGSH
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund will invest at least 90% of its net assets (including, for this
+  purpose, any borrowings for investment purposes) in securities included in the index.
+  The index includes all publicly-issued U.S. Treasury securities that have a remaining
+  maturity of greater than or equal to one year and less than three years, are rated
+  investment grade, and have $300 million or more of outstanding face value. The securities
+  in the index must be denominated in U.S. dollars and must be fixed-rate and non-convertible.
+morningstar_rating: 4.0
+name: Schwab Short-Term U.S. Treasury
+ticker: SCHO

@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_term_bond
+asset_hash: 96fe6ee79eeb0dbafecc
+benchmark_asset: AGG
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: This index measures the performance of a wide spectrum of public, investment-grade,
+  taxable, fixed income securities in the United States-including government, corporate,
+  and international dollar-denominated bonds, as well as mortgage-backed and asset-backed
+  securities-all with maturities of more than 1 year. All of the fund's investments
+  will be selected through the sampling process, and at least 80% of its assets will
+  be invested in bonds held in the index.
+morningstar_rating: 3.0
+name: Vanguard Total Bond Market ETF
+ticker: BND

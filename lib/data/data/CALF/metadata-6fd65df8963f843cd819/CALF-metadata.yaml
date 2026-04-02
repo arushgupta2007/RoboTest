@@ -1,0 +1,13 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- small_cap_equity
+asset_hash: 6fd65df8963f843cd819
+benchmark_asset: IJR
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: Under normal circumstances, at least 80% of the fund's total assets (exclusive
+  of collateral held from securities lending) will be invested in the component securities
+  of the index. The index uses an objective, rules-based methodology to provide exposure
+  to small-capitalization U.S. companies with high free cash flow yields.
+morningstar_rating: 1.0
+name: Pacer US Small Cap Cash Cows ET
+ticker: CALF

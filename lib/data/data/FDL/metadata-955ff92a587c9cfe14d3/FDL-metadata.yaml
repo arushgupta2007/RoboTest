@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- low_vol_equity
+asset_hash: 955ff92a587c9cfe14d3
+benchmark_asset: VTV
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund will normally invest at least 90% of its net assets (including
+  investment borrowings) in the securities that comprise the index. The index is designed
+  to measure the performance of the 100 highest-yielding stocks that have a consistent
+  record of dividend payment and have the ability to sustain their dividend payments.
+  It is non-diversified.
+morningstar_rating: 4.0
+name: First Trust Morningstar ETF
+ticker: FDL

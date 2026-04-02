@@ -1,0 +1,1038 @@
+# Directory to place all the data and benchmark results
+data_dir: ./lib/data
+
+# Configure Downloaded data
+data:
+  download_start: 2010-01-01
+  download_end: 2026-01-10
+  freq: 1d
+
+  max_missing_pct: 0.05
+
+# Configure CAS Calculation
+cas:
+  fund_manager_rating_weight: 0.1
+  alpha_generation_weight: 0.3
+  sharpe_ratio_weight: 0.3
+  macro_correlation_weight: 0.3
+  projection_weight: 0.00
+
+  macro_factors_config:
+    interest_rate:
+      ticker: DTB3
+      asset_category: uninvestable
+      data_src: fred
+      morningstar_rating: 3
+      benchmark_asset: DTB3
+
+    inflation:
+      ticker: PCEPI
+      asset_category: uninvestable
+      data_src: fred
+      morningstar_rating: 3
+      benchmark_asset: PCEPI
+
+    usd_index: 
+      ticker: TWEXBGSMTH
+      asset_category: uninvestable
+      data_src: fred
+      morningstar_rating: 3
+      benchmark_asset: TWEXBGSMTH
+
+    oil_price: 
+      ticker: DCOILWTICO
+      asset_category: uninvestable
+      data_src: fred
+      morningstar_rating: 3
+      benchmark_asset: DCOILWTICO
+
+    interest_rate_weight: 0.25
+    inflation_weight: 0.25
+    usd_index_weight: 0.25
+    oil_price_weight: 0.25
+
+    macro_rolling_years: 3
+
+    normalize_sigmoid_k: 5
+    normalize_sigmoid_mid: 1
+
+  sharpe_ratio_config:
+    risk_free_interest:
+      ticker: DGS3MO
+      asset_category: uninvestable
+      data_src: fred
+      morningstar_rating: 3
+      benchmark_asset: DGS3MO
+
+    sharpe_rolling_years: 3
+
+    normalize_sigmoid_k: 2.5
+    normalize_sigmoid_mid: 2
+
+  alpha_generation_config:
+    alpha_rolling_years_1: 3
+    alpha_rolling_years_2: 5
+
+    alpha_normalize_k: 40
+    alpha_score_window_ratio: 0.5
+
+# Configure Backtesting engine
+backtest:
+  initial_capital: 1000000
+
+  rebalancing_months:
+    - 1
+    - 4
+    - 7
+    - 10
+
+  max_assets_per_category: 10
+
+  # risk_to_asset_category_dist:
+
+  risk_benchmarks:
+    ALP-VL: 
+      - ticker: BIL
+        asset_category: uninvestable
+        data_src: yfinance
+        morningstar_rating: 3
+        benchmark_asset: BIL
+
+    ALP-L: 
+      - ticker: AOK
+        asset_category: uninvestable
+        data_src: yfinance
+        morningstar_rating: 3
+        benchmark_asset: AOK
+
+    ALP-N: 
+      - ticker: AOM
+        asset_category: uninvestable
+        data_src: yfinance
+        morningstar_rating: 3
+        benchmark_asset: AOM
+
+    ALP-H: 
+      - ticker: IJH
+        asset_category: uninvestable
+        data_src: yfinance
+        morningstar_rating: 3
+        benchmark_asset: IJH
+
+    ALP-VH: 
+      - ticker: IXN
+        asset_category: uninvestable
+        data_src: yfinance
+        morningstar_rating: 3
+        benchmark_asset: IXN
+
+  benchmark_dates:
+    - [2023-01-01, 2026-01-01]
+    - [2021-01-01, 2026-01-01]
+    - [2016-01-01, 2026-01-01]
+    - [2018-01-01, 2021-01-01]
+
+# Asset List
+asset_universe:
+  # -------------------------- Short Term Bonds ------------------------
+  - ticker: BIL
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: SGOV # iShares 0-3 Month Treasury (The standard "Cash" hurdle)
+
+  - ticker: SGOV
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: BIL  # SPDR 1-3 Month T-Bill (Direct passive-to-passive peer)
+
+  - ticker: SHV
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: BIL  # SPDR Bloomberg 1-3 Month T-Bill (The pure cash proxy)
+
+  - ticker: SHY
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VGSH # Vanguard Short-Term Treasury (Low-cost 1-3yr Treasury proxy)
+
+  - ticker: VGSH
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: SCHO # Schwab Short-Term Treasury (Direct rival with identical duration)
+
+  - ticker: SCHO
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VGSH # Vanguard Short-Term Treasury (The passive industry standard)
+
+  - ticker: IGSB
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: SPSB # SPDR Portfolio Short Term Corp Bond (Passive market-cap weight proxy)
+
+  - ticker: VCSH
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: IGSB # iShares Short-Term Corporate (The most liquid peer for comparison)
+
+  - ticker: ISTB
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: BSV  # Vanguard Short-Term Bond (Broad market benchmark for 1-5yr bonds)
+
+  - ticker: MINT
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: BIL  # SPDR Bloomberg 1-3 Month T-Bill (MINT is active; BIL is the passive hurdle)
+
+  - ticker: ICSH
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: SHV  # iShares Short Treasury Bond (The ultra-short passive hurdle)
+
+  - ticker: JPST
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: MINT # PIMCO Enhanced Short Maturity (The "Best-in-Class" active peer benchmark) 
+
+  - ticker: SPSB
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: BIL # Base hurdle for Short-Term Corporate Bonds
+
+  - ticker: BSV
+    asset_category: short_term_bond
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: ISTB # Base hurdle for Short-Term Corporate Bonds
+
+  # -------------------------- Mid Term Bonds ------------------------
+  - ticker: AGG
+    asset_category: mid_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: BND  # iShares Core U.S. Aggregate Bond (The universal "Market" benchmark)
+
+  - ticker: BND
+    asset_category: mid_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: AGG  # iShares Core U.S. Aggregate Bond (The universal "Market" benchmark)
+
+  - ticker: IEF
+    asset_category: mid_term_bond
+    data_src: yfinance
+    morningstar_rating: 5
+    benchmark_asset: VGIT # Vanguard Intermediate-Term Treasury (Like-to-like 7-10yr Treasury)
+
+  - ticker: VCIT
+    asset_category: mid_term_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: SPIB # SPDR Portfolio Interm Term Corp Bond (The passive corporate hurdle)
+
+  - ticker: BIV
+    asset_category: mid_term_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: BND  # Vanguard Total Bond (BIV is 5-10yr; BND is the broader "Agg" hurdle)
+
+  - ticker: FBND
+    asset_category: mid_term_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: AGG  # Fidelity Total Bond is active; AGG is the passive benchmark to prove Alpha
+
+  - ticker: JCPB
+    asset_category: mid_term_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: BND  # JPMorgan Core Plus is active; BND is the "Core" passive hurdle
+
+  - ticker: SCHZ
+    asset_category: mid_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: AGG  # Schwab's version of the Aggregate Bond index
+
+  - ticker: SPIB
+    asset_category: mid_term_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VCIT # Vanguard's Intermediate Corp Bond (Primary liquidity/peer benchmark)
+
+  - ticker: VGIT
+    asset_category: mid_term_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: IEF  # iShares 7-10 Year Treasury (The most liquid rival for Treasury Alpha)
+
+  - ticker: FIGB
+    asset_category: mid_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: AGG  # Fidelity Investment Grade Bond (Active) vs the Passive Aggregate
+
+  - ticker: UST
+    asset_category: mid_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: IEF  # ProShares Ultra 7-10yr (2x Leverage vs the 1x IEF hurdle)
+
+  - ticker: GVI
+    asset_category: mid_term_bond
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: VGIT  # Vanguard Total Bond (GVI is Interm/Long Gov/Credit; BND is the "Agg" hurdle)
+
+
+  # -------------------------- Long Term Bonds ------------------------
+  - ticker: TLT
+    asset_category: long_term_bond
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: VGLT # Vanguard Long-Term Treasury (The lowest-cost passive peer for comparison)
+
+  - ticker: VGLT
+    asset_category: long_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: TLT  # iShares 20+ Year Treasury (The liquidity king and standard 20yr+ hurdle)
+
+  - ticker: VCLT
+    asset_category: long_term_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: SPLB # SPDR Portfolio Long Term Corp Bond (The market-cap weight passive proxy)
+
+  - ticker: IGLB
+    asset_category: long_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VCLT # Vanguard Long-Term Corp Bond (VCLT is the primary rival for corporate Alpha)
+
+  - ticker: EDV
+    asset_category: long_term_bond
+    data_src: yfinance
+    morningstar_rating: 1
+    benchmark_asset: ZROZ # PIMCO 25+ Year Zero Coupon (Zero-coupon bonds are a unique "Very High Beta" sub-class)
+
+  - ticker: SPTL
+    asset_category: long_term_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VGLT # Vanguard Long-Term Treasury (Comparison of 10-25yr vs 20yr+ Treasury bands)
+
+  - ticker: BLV
+    asset_category: long_term_bond
+    data_src: yfinance
+    morningstar_rating: 1
+    benchmark_asset: VCLT # Vanguard Long-Term Bond (BLV is broader; VCLT is the corporate-only peer)
+
+  - ticker: ZROZ
+    asset_category: long_term_bond
+    data_src: yfinance
+    morningstar_rating: 1
+    benchmark_asset: EDV # Vanguard Extended Duration Treasury (The pure duration rival)
+
+  - ticker: SPLB
+    asset_category: long_term_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VGLT # Base hurdle for Long-Term Corporate Bonds
+
+  # -------------------------- High Yied Bonds ------------------------
+  - ticker: HYG
+    asset_category: high_yield_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: USHY # iShares Broad High Yield (The low-cost, broader passive hurdle)
+
+  - ticker: JNK
+    asset_category: high_yield_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: HYG  # iShares High Yield (The liquidity king and primary sector hurdle)
+
+  - ticker: USHY
+    asset_category: high_yield_bond
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: SPHY # SPDR Portfolio High Yield (Direct low-cost passive competitor)
+
+  - ticker: FALN
+    asset_category: high_yield_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: HYG  # iShares High Yield (FALN tracks "Fallen Angels"; HYG is the broad junk hurdle)
+
+  - ticker: ANGL
+    asset_category: high_yield_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: FALN # VanEck Fallen Angel High Yield (Peer-to-peer specialized benchmark)
+
+  - ticker: SPHY
+    asset_category: high_yield_bond
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: HYG # VanEck Fallen Angel High Yield (Peer-to-peer specialized benchmark)
+
+
+  # -------------------------- REITs ------------------------
+  - ticker: VNQ
+    asset_category: reit
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: SCHH # Schwab US REIT (The lowest-cost passive peer for broad US Real Estate)
+
+  - ticker: SCHH
+    asset_category: reit
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VNQ  # Vanguard Real Estate (The liquidity king and primary sector hurdle)
+
+  - ticker: O
+    asset_category: reit
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VNQ  # Realty Income is a "Retail/Triple Net" play; VNQ is the broad market hurdle
+
+  - ticker: PLD
+    asset_category: reit
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: SRVR # Pacer Benchmark Data & Infrastructure (PLD is industrial; SRVR is a specialized logistics/tech peer)
+
+  - ticker: AMT
+    asset_category: reit
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VNQ  # American Tower (Cell Towers); VNQ is the broad hurdle to prove "Tech-REIT" Alpha
+
+  - ticker: XLRE
+    asset_category: reit
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: IYR  # iShares US Real Estate (S&P 500 Real Estate sector vs. the broader US market)
+
+  - ticker: SRVR
+    asset_category: reit
+    data_src: yfinance
+    morningstar_rating: 1
+    benchmark_asset: VNQ  # Data Center focused; benchmarked against broad Real Estate to show "Tech Premium"
+
+  - ticker: REET
+    asset_category: reit
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VNQI # Vanguard Global ex-US Real Estate (REET is global; VNQI is the non-US component hurdle)
+
+  - ticker: FRI
+    asset_category: reit
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VNQ  # First Trust S&P REIT (Active-ish strategy vs. the passive Vanguard standard)
+
+  - ticker: MORT
+    asset_category: reit
+    data_src: yfinance
+    morningstar_rating: 1
+    benchmark_asset: MBB  # iShares MBS ETF (MORT tracks Mortgage REITs; MBB is the "Safe" Agency bond hurdle)
+
+  - ticker: IYR
+    asset_category: reit
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VNQ  # iShares US Real Estate (S&P 500 Real Estate sector vs. the broader US market)
+
+  - ticker: VNQI
+    asset_category: reit
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: REET  # iShares US Real Estate (S&P 500 Real Estate sector vs. the broader US market)
+
+  - ticker: MBB
+    asset_category: reit
+    data_src: yfinance
+    morningstar_rating: 1
+    benchmark_asset: AGG  # iShares MBS ETF (MORT tracks Mortgage REITs; MBB is the "Safe" Agency bond hurdle)
+
+  # -------------------------- LVE ------------------------
+  - ticker: USMV
+    asset_category: low_vol_equity
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: SPY  # S&P 500 ETF (The broad market hurdle for min-vol strategies)
+
+  - ticker: SPLV
+    asset_category: low_vol_equity
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: SPY  # S&P 500 ETF (Pure low-vol stocks vs the market-cap weighted index)
+
+  - ticker: XMLV
+    asset_category: low_vol_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: IJH  # S&P MidCap 400 (The like-to-like mid-cap market hurdle)
+
+  - ticker: XSLV
+    asset_category: low_vol_equity
+    data_src: yfinance
+    morningstar_rating: 1
+    benchmark_asset: IJR  # S&P Small-Cap 600 (The like-to-like small-cap market hurdle)
+
+  - ticker: LGLV
+    asset_category: low_vol_equity
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: VTI  # Vanguard Total Stock Market (LGLV is broad; VTI is the passive total market peer)
+
+  - ticker: FDL
+    asset_category: low_vol_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VTV  # Vanguard Value ETF (FDL targets stable dividends, making it a "Value" hurdle)
+
+  - ticker: EFAV
+    asset_category: low_vol_equity
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: EFA  # MSCI EAFE (The international developed market hurdle for min-vol)
+
+  - ticker: EEMV
+    asset_category: low_vol_equity
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: EEM  # MSCI Emerging Markets (The high-risk emerging market hurdle)
+
+  - ticker: TDV
+    asset_category: low_vol_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: NOBL # ProShares Dividend Aristocrats (Benchmark for dividend-led low volatility)
+
+  # -------------------------- GOVT SEC ------------------------
+  # - ticker: BIL
+  #   asset_category: government_security
+  #   data_src: yfinance
+  #   morningstar_rating: 2
+  #   benchmark_asset: SGOV # iShares 0-3 Month Treasury (The standard "Cash" hurdle)
+
+  # - ticker: SGOV
+  #   asset_category: government_security
+  #   data_src: yfinance
+  #   morningstar_rating: 3
+  #   benchmark_asset: BIL  # SPDR 1-3 Month T-Bill (Direct passive-to-passive peer)
+
+  # - ticker: SHY
+  #   asset_category: government_security
+  #   data_src: yfinance
+  #   morningstar_rating: 3
+  #   benchmark_asset: VGSH # Vanguard Short-Term Treasury (1-3 Year maturity hurdle)
+
+  # - ticker: IEI
+  #   asset_category: government_security
+  #   data_src: yfinance
+  #   morningstar_rating: 4
+  #   benchmark_asset: VGIT # Vanguard Intermediate-Term Treasury (3-7 Year maturity hurdle)
+
+  # - ticker: IEF
+  #   asset_category: government_security
+  #   data_src: yfinance
+  #   morningstar_rating: 5
+  #   benchmark_asset: SCHO # Schwab Intermediate Treasury (7-10 Year maturity hurdle)
+
+  # - ticker: TLT
+  #   asset_category: government_security
+  #   data_src: yfinance
+  #   morningstar_rating: 2
+  #   benchmark_asset: VGLT # Vanguard Long-Term Treasury (20+ Year maturity hurdle)
+
+  # - ticker: TIP
+  #   asset_category: government_security
+  #   data_src: yfinance
+  #   morningstar_rating: 3
+  #   benchmark_asset: VTIP # Vanguard Short-Term TIPS (Inflation-Protected hurdle)
+
+  # - ticker: GOVT
+  #   asset_category: government_security
+  #   data_src: yfinance
+  #   morningstar_rating: 3
+  #   benchmark_asset: BWX  # SPDR International Treasury (Use this to show "Home Bias" Alpha)
+
+  # - ticker: UST
+  #   asset_category: government_security
+  #   data_src: yfinance
+  #   morningstar_rating: 3
+  #   benchmark_asset: IEF  # ProShares Ultra 7-10yr (2x Leverage vs the 1x IEF hurdle)
+
+  # - ticker: VTEB
+  #   asset_category: government_security
+  #   data_src: yfinance
+  #   morningstar_rating: 3
+  #   benchmark_asset: MUB  # iShares National Muni Bond (Tax-exempt "Gov" hurdle)
+
+
+  # -------------------------- INVIT ------------------------
+
+  # -------------------------- Large Cap Equity ------------------------
+  - ticker: VOO
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: SPY  # Vanguard S&P 500 (The ultimate passive-to-passive "Core" hurdle)
+
+  - ticker: ITOT
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VTI  # Vanguard S&P 500 (The ultimate passive-to-passive "Core" hurdle)
+
+  - ticker: VUG
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: SPY  # Vanguard S&P 500 (The ultimate passive-to-passive "Core" hurdle)
+
+  - ticker: MGK
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VUG  # Vanguard S&P 500 (The ultimate passive-to-passive "Core" hurdle)
+
+  - ticker: IVE
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VTV  # Vanguard S&P 500 (The ultimate passive-to-passive "Core" hurdle)
+
+  - ticker: VIG
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: SPY  # Vanguard S&P 500 (The ultimate passive-to-passive "Core" hurdle)
+
+  - ticker: NOBL
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: VIG  # Vanguard S&P 500 (The ultimate passive-to-passive "Core" hurdle)
+
+  - ticker: IVV
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VOO  # Vanguard S&P 500 (The ultimate passive-to-passive "Core" hurdle)
+
+  - ticker: QQQ
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 5
+    benchmark_asset: MGK  # Vanguard Mega Cap Growth (The "High-Octane" growth hurdle)
+
+  - ticker: VTV
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: IVE  # iShares S&P 500 Value (The "Cheap Stocks" style hurdle)
+
+  - ticker: SCHG
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VUG  # Vanguard Growth ETF (The standard "Big Tech" growth peer)
+
+  - ticker: RSP
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: SPY  # S&P 500 (RSP is Equal-Weight; SPY is Cap-Weight. This measures "Size Alpha")
+
+  - ticker: COWZ
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VTV  # Vanguard Value (COWZ picks high Free Cash Flow; VTV is the broad Value hurdle)
+
+  - ticker: DGRO
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 5
+    benchmark_asset: VIG  # Vanguard Dividend Appreciation (The "Quality Dividend" peer-to-peer battle)
+
+  - ticker: VTI
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: ITOT # iShares Core Total US Stock Market (Total Market vs Total Market)
+
+  - ticker: AMCPX
+    asset_category: large_cap_equity # Proxy for American Funds AMCAP (Active)
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: SPY  # S&P 500 (The passive hurdle an active manager MUST beat)
+
+  - ticker: DIA
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: SPY  # Dow Jones Industrial Average vs S&P 500 (Blue Chip concentration Alpha)
+
+  - ticker: SPY
+    asset_category: large_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VOO  # Dow Jones Industrial Average vs S&P 500 (Blue Chip concentration Alpha)
+
+
+  # -------------------------- Mid Cap Equity ------------------------
+  - ticker: IJH
+    asset_category: mid_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VO   # Vanguard Mid-Cap (The passive-to-passive core battle)
+
+  - ticker: IVOO
+    asset_category: mid_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: IJH # Vanguard S&P Mid-Cap 400 (Tracking the index vs. a broader proxy)
+
+  - ticker: VOT
+    asset_category: mid_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VO # Vanguard S&P Mid-Cap 400 (Tracking the index vs. a broader proxy)
+
+  - ticker: VOE
+    asset_category: mid_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VO # Vanguard S&P Mid-Cap 400 (Tracking the index vs. a broader proxy)
+
+  - ticker: VO
+    asset_category: mid_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: IVOO # Vanguard S&P Mid-Cap 400 (Tracking the index vs. a broader proxy)
+
+  - ticker: IWP
+    asset_category: mid_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VOT  # Vanguard Mid-Cap Growth (Style-pure growth hurdle)
+
+  - ticker: IWR
+    asset_category: mid_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: IJH  # Russell Midcap vs. S&P MidCap 400 (Index-to-Index Alpha)
+
+  - ticker: IWS
+    asset_category: mid_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VOE  # Vanguard Mid-Cap Value (Style-pure value hurdle)
+
+  - ticker: MDY
+    asset_category: mid_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: IJH  # SPDR S&P 400 vs. iShares S&P 400 (Liquidity vs. Fee Alpha)
+
+  - ticker: XMMO
+    asset_category: mid_cap_equity
+    data_src: yfinance
+    morningstar_rating: 5
+    benchmark_asset: IJH  # Invesco S&P MidCap Momentum vs. The Core Index (Factor Alpha)
+
+  - ticker: IMCG
+    asset_category: mid_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: IWP  # iShares Morningstar Mid-Cap Growth vs. Russell Mid-Cap Growth
+
+  - ticker: RFV
+    asset_category: mid_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: IWS  # Invesco S&P MidCap 400 Pure Value vs. Broad Mid-Cap Value
+
+  - ticker: SCHM
+    asset_category: mid_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VO   # Schwab's version of the total mid-cap market
+
+  # -------------------------- Small Cap Equity ------------------------
+  - ticker: IWM
+    asset_category: small_cap_equity
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: VTI  # Vanguard Total Stock Market (Broad market hurdle for small-cap Beta)
+
+  - ticker: IJR
+    asset_category: small_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: IWM  # Russell 2000 vs S&P 600 (Quality Alpha: S&P 600 usually wins)
+
+  - ticker: VB
+    asset_category: small_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: SCHA # Schwab US Small-Cap (The passive-to-passive core battle)
+
+  - ticker: SCHA
+    asset_category: small_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VB # Schwab US Small-Cap (The passive-to-passive core battle)
+
+  - ticker: VBR
+    asset_category: small_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VB # Schwab US Small-Cap (The passive-to-passive core battle)
+
+  - ticker: IWO
+    asset_category: small_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VBK  # Vanguard Small-Cap Growth (Style-pure growth hurdle)
+
+  - ticker: IWN
+    asset_category: small_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VBR  # Vanguard Small-Cap Value (Style-pure value hurdle)
+
+  - ticker: AVUV
+    asset_category: small_cap_equity
+    data_src: yfinance
+    morningstar_rating: 5
+    benchmark_asset: IWN  # Avantis US Small Cap Value vs Russell 2000 Value (Active Alpha)
+
+  - ticker: VBK
+    asset_category: small_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: IWO  # Vanguard Small Growth vs iShares Russell 2000 Growth
+
+  - ticker: CALF
+    asset_category: small_cap_equity
+    data_src: yfinance
+    morningstar_rating: 1
+    benchmark_asset: IJR  # Pacer US Small Cap Cash Cows vs S&P 600 (Cash Flow Factor Alpha)
+
+  - ticker: CSB
+    asset_category: small_cap_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: IJR  # VictoryShares US Small Cap High Div vs S&P 600
+
+  - ticker: PSCU
+    asset_category: small_cap_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: IJR  # Invesco S&P SmallCap Utilities (Sector-specific small cap hurdle)
+
+  # -------------------------- International Equity ------------------------
+  - ticker: IXUS
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VXUS # iShares Core Total Intl Stock (The direct total-market passive peer)
+
+  - ticker: VXUS
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: IXUS # iShares Core Total Intl Stock (The direct total-market passive peer)
+
+  - ticker: EEM
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: IEMG # iShares Core Total Intl Stock (The direct total-market passive peer)
+
+  - ticker: VEA
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: IEFA # iShares Core MSCI EAFE (Benchmark for Developed Markets ex-US)
+
+  - ticker: VWO
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: IEMG # iShares Core MSCI Emerging Markets (The primary hurdle for EM Alpha)
+
+  - ticker: SCHF
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VEA  # Schwab International Equity vs Vanguard Developed Markets
+
+  - ticker: EFA
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: IEFA # iShares MSCI EAFE (Large-cap) vs the Investable Market Index (IMI)
+
+  - ticker: CGIC
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VXUS # Capital Group Intl Core (Active) vs Vanguard Total Intl (Passive Hurdle)
+
+  - ticker: VIGI
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VXUS # Vanguard Intl Dividend Appreciation vs Broad International
+
+  - ticker: VSS
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: SCZ  # iShares MSCI EAFE Small-Cap (Like-to-like small-cap hurdle)
+
+  - ticker: SCZ
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: VEA  # iShares MSCI EAFE Small-Cap (Like-to-like small-cap hurdle)
+
+  - ticker: EFV
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: IEFA # iShares MSCI EAFE Value vs the Broad EAFE Index
+
+  - ticker: IDEV
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: VEA  # iShares MSCI Intl Developed vs Vanguard Developed
+
+  - ticker: IEMG
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VEA # Base hurdle for Emerging Markets (Core)
+
+  - ticker: IEFA
+    asset_category: international_equity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: VEA # iShares MSCI EAFE Value vs the Broad EAFE Index
+
+
+  # -------------------------- Commodities ------------------------
+  - ticker: GSG
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 2
+    benchmark_asset: DBC  # Invesco DB Commodity (The standard "Broad Basket" hurdle)
+
+  - ticker: DBC
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: PDBC # Invesco Optimum Yield (Comparison of K-1 vs No-K-1 structures)
+
+  - ticker: PDBC
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: GSG  # iShares GSCI (Energy-heavy hurdle for broad Alpha)
+
+  - ticker: IAU
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: GLD  # SPDR Gold Shares (The liquidity king and primary gold hurdle)
+
+  - ticker: GLD
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 5
+    benchmark_asset: DBC  # SPDR Gold Shares (The liquidity king and primary gold hurdle)
+
+  - ticker: SIVR
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: GLD  # SPDR Gold Shares (The liquidity king and primary gold hurdle)
+
+  - ticker: DBA
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: DBC  # SPDR Gold Shares (The liquidity king and primary gold hurdle)
+
+  - ticker: BNO
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 4
+    benchmark_asset: DBC  # SPDR Gold Shares (The liquidity king and primary gold hurdle)
+
+  - ticker: SLV
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: SIVR # Aberdeen Physical Silver (The low-cost physical silver peer)
+
+  - ticker: USO
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: BNO  # United States Brent Oil (WTI vs Brent benchmark Alpha)
+
+  - ticker: BCI
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: DBC  # Aberdeen Bloomberg All Commodity vs Invesco DB
+
+  - ticker: WEAT
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: DBA  # Invesco Agriculture (Single grain vs broad Ag hurdle)
+
+  - ticker: PALL
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: GLD  # Gold as the "Safe Haven" hurdle for industrial precious metals
+
+  - ticker: COM
+    asset_category: commodity
+    data_src: yfinance
+    morningstar_rating: 3
+    benchmark_asset: PDBC # Direxion Active Commodity vs Passive Optimum Yield
+
+
+  # -------------------------- Uninvestable ------------------------
+ 
+
+# General Configs
+trading_days_exchange: NYSE
+no_trading_days: 252

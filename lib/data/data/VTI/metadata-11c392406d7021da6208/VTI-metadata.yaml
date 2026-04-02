@@ -1,0 +1,16 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: 11c392406d7021da6208
+benchmark_asset: ITOT
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund employs an indexing investment approach designed to track the
+  performance of the index, which represents approximately 100% of the investable
+  U.S. stock market and includes large-, mid-, small-, and micro-cap stocks regularly
+  traded on the New York Stock Exchange and Nasdaq. It invests by sampling the index,
+  meaning that it holds a broadly diversified collection of securities that, in the
+  aggregate, approximates the full index in terms of key characteristics. The fund
+  is non-diversified.
+morningstar_rating: 4.0
+name: Vanguard Total Stock Market ETF
+ticker: VTI

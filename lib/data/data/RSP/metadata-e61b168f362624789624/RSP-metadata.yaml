@@ -1,0 +1,13 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: e61b168f362624789624
+benchmark_asset: SPY
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The fund generally will invest at least 90% of its total assets in securities\
+  \ that comprise the underlying index. Strictly in accordance with its guidelines\
+  \ and mandated procedures, the index provider compiles, maintains and calculates\
+  \ the underlying index, which consists of all of the of the S&P 500\xAE Index."
+morningstar_rating: 2.0
+name: Invesco S&P 500 Equal Weight ET
+ticker: RSP

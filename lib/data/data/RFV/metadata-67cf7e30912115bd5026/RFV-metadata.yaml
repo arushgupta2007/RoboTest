@@ -1,0 +1,12 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- mid_cap_equity
+asset_hash: 67cf7e30912115bd5026
+benchmark_asset: IWS
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The fund generally will invest at least 90% of its total assets in securities\
+  \ that comprise the underlying index. The underlying index is composed of a subset\
+  \ of securities from the S&P MidCap 400\xAE Index that exhibit strong value characteristics."
+morningstar_rating: 4.0
+name: Invesco S&P Midcap 400 Pure Val
+ticker: RFV

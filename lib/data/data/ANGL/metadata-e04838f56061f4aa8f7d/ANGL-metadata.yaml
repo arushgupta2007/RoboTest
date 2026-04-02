@@ -1,0 +1,13 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- high_yield_bond
+asset_hash: e04838f56061f4aa8f7d
+benchmark_asset: FALN
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund normally invests at least 80% of its total assets in securities
+  that comprise the fund's benchmark index. The index is comprised of below investment
+  grade corporate bonds denominated in U.S. dollars that were rated investment grade
+  at the time of issuance. It is non-diversified.
+morningstar_rating: 4.0
+name: 'VanEck Fallen Angel High Yield '
+ticker: ANGL

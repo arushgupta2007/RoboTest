@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: a139152dc9c0c9c5ae6d
+benchmark_asset: DBC
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The index reflects the return on a fully collateralized investment in\
+  \ the Bloomberg Commodity IndexSM (\u201CBCOM\u201D), which is composed of futures\
+  \ contracts on physical commodities and is designed to be a highly liquid and broad-based\
+  \ benchmark for commodities futures investments. The fund invests in exchange-traded\
+  \ commodity futures contracts through a wholly-owned subsidiary of the fund organized\
+  \ under the laws of the Cayman Islands (the \u201CSubsidiary\u201D). It is non-diversified."
+morningstar_rating: 3.0
+name: abrdn Bloomberg All Commodity S
+ticker: BCI

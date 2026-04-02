@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- large_cap_equity
+asset_hash: d95b41f926374cb517d3
+benchmark_asset: SPY
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The adviser employs an indexing investment approach designed to track
+  the performance of the index, which consists of common stocks of companies that
+  have a record of increasing dividends over time. The adviser attempts to replicate
+  the target index by investing all, or substantially all, of its assets in the stocks
+  that make up the index, holding each stock in approximately the same proportion
+  as its weighting in the index.
+morningstar_rating: 3.0
+name: Vanguard Div Appreciation ETF
+ticker: VIG

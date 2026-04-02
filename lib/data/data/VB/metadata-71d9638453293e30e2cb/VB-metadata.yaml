@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- small_cap_equity
+asset_hash: 71d9638453293e30e2cb
+benchmark_asset: SCHA
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund advisor employs an indexing investment approach designed to
+  track the performance of the CRSP US Small Cap Index, a broadly diversified index
+  of stocks of small U.S. companies. The advisor attempts to replicate the target
+  index by investing all, or substantially all, of its assets in the stocks that make
+  up the index, holding each stock in approximately the same proportion as its weighting
+  in the index.
+morningstar_rating: 4.0
+name: Vanguard Small-Cap ETF
+ticker: VB

@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- low_vol_equity
+asset_hash: a6d43d9fd6a26b54cb50
+benchmark_asset: SPY
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund will invest at least 80% of its assets in the component securities
+  of its underlying index and in investments that have economic characteristics that
+  are substantially identical to the component securities of its underlying index.
+  The index measures the performance of large and mid-capitalization equity securities
+  listed on stock exchanges in the U.S. that, in the aggregate, have lower volatility
+  relative to the large- and mid-cap U.S. equity market.
+morningstar_rating: 2.0
+name: iShares MSCI USA Min Vol Factor
+ticker: USMV

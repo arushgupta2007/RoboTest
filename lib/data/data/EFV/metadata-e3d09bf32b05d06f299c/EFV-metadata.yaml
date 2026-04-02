@@ -1,0 +1,14 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- international_equity
+asset_hash: e3d09bf32b05d06f299c
+benchmark_asset: IEFA
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund generally invests at least 80% of its assets in the component
+  securities of its underlying index and in investments that have economic characteristics
+  that are substantially identical to the component securities of its underlying index.
+  The underlying index is a subset of the MSCI EAFE Index. Constituents of the underlying
+  index include securities from Europe, Australasia and the Far East.
+morningstar_rating: 4.0
+name: iShares MSCI EAFE Value ETF
+ticker: EFV

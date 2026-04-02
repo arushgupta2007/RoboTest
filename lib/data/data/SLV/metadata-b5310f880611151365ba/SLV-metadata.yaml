@@ -1,0 +1,13 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: b5310f880611151365ba
+benchmark_asset: SIVR
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The Trust seeks to reflect such performance before payment of the Trust's
+  expenses and liabilities. It is not actively managed. The Trust does not engage
+  in any activities designed to obtain a profit from, or to ameliorate losses caused
+  by, changes in the price of silver.
+morningstar_rating: 3.0
+name: iShares Silver Trust
+ticker: SLV

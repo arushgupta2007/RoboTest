@@ -1,0 +1,16 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- commodity
+asset_hash: 768e31facdde08cfe752
+benchmark_asset: DBC
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: "The Trust holds long positions in index futures that have settlement\
+  \ values at expiration based on the level of the S&P GSCI-ER at that time, and earning\
+  \ interest on its non-cash Collateral Assets used to satisfy applicable margin requirements\
+  \ on those index futures positions. The index reflects the return of the S&P GSCI-ER,\
+  \ together with the return on specified U.S. Treasury securities that are deemed\
+  \ to have been held to collateralize a hypothetical long position in the futures\
+  \ contracts comprising the S&P GSCI\u2122."
+morningstar_rating: 2.0
+name: 'iShares GSCI Commodity-Indexed '
+ticker: GSG
