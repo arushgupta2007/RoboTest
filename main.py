@@ -25,6 +25,7 @@ from lib.models.risk_profiles import RiskProfiles
 from lib.utils.config import load_config_file, get_config_hash
 from lib.backtest.metrics import calculate_metrics
 from lib.models.assets import AssetCategories, Asset, DataSrc
+from lib.questionnaire import calculate_portfolio_weights
 
 # Page config
 st.set_page_config(page_title="RoboAdvisor Backtest", layout="wide")
@@ -38,6 +39,10 @@ if "config" not in st.session_state:
     st.session_state.config = None
 if "config_dict" not in st.session_state:
     st.session_state.config_dict = None
+if "custom_portfolio_weights" not in st.session_state:
+    st.session_state.custom_portfolio_weights = None
+if "custom_portfolio_df" not in st.session_state:
+    st.session_state.custom_portfolio_df = None
 
 
 def load_config_from_yaml(yaml_str: str) -> Config:
@@ -142,7 +147,9 @@ def config_builder_page():
     with st.form("config_form"):
         st.subheader("1. Data Directory")
         data_dir = st.text_input(
-            "Data Directory", value=get_nested(["data_dir"], "./lib/data")
+            "Data Directory",
+            value=get_nested(["data_dir"], "./lib/data"),
+            disabled=True,
         )
 
         st.subheader("2. Data Download Settings")
@@ -346,28 +353,33 @@ def config_builder_page():
             ),
             key="slider_macro_rolling",
         )
-        normalize_sigmoid_k = st.slider(
-            "Normalize Sigmoid K (Macro)",
-            0.0,
-            10.0,
-            value=float(
-                get_nested(["cas", "macro_factors_config", "normalize_sigmoid_k"], 5.0)
-            ),
-            step=0.5,
-            key="slider_macro_k",
-        )
-        normalize_sigmoid_mid = st.slider(
-            "Normalize Sigmoid Mid (Macro)",
-            0.0,
-            5.0,
-            value=float(
-                get_nested(
-                    ["cas", "macro_factors_config", "normalize_sigmoid_mid"], 1.0
-                )
-            ),
-            step=0.25,
-            key="slider_macro_mid",
-        )
+        col1, col2 = st.columns(2)
+        with col1:
+            normalize_sigmoid_k = st.slider(
+                "Normalize Sigmoid K (Macro)",
+                0.0,
+                10.0,
+                value=float(
+                    get_nested(
+                        ["cas", "macro_factors_config", "normalize_sigmoid_k"], 5.0
+                    )
+                ),
+                step=0.5,
+                key="slider_macro_k",
+            )
+        with col2:
+            normalize_sigmoid_mid = st.slider(
+                "Normalize Sigmoid Mid (Macro)",
+                0.0,
+                5.0,
+                value=float(
+                    get_nested(
+                        ["cas", "macro_factors_config", "normalize_sigmoid_mid"], 1.0
+                    )
+                ),
+                step=0.25,
+                key="slider_macro_mid",
+            )
 
         st.subheader("5. Sharpe Ratio Config")
         sharpe_cfg = get_nested(["cas", "sharpe_ratio_config"], {})
@@ -401,22 +413,25 @@ def config_builder_page():
             value=int(sharpe_cfg.get("sharpe_rolling_years", 3)),
             key="sharpe_rolling",
         )
-        sharpe_sigmoid_k = st.slider(
-            "Normalize Sigmoid K (Sharpe)",
-            0.0,
-            5.0,
-            value=float(sharpe_cfg.get("normalize_sigmoid_k", 2.5)),
-            step=0.25,
-            key="sharpe_sigmoid_k",
-        )
-        sharpe_sigmoid_mid = st.slider(
-            "Normalize Sigmoid Mid (Sharpe)",
-            0.0,
-            5.0,
-            value=float(sharpe_cfg.get("normalize_sigmoid_mid", 2.0)),
-            step=0.25,
-            key="sharpe_sigmoid_mid",
-        )
+        col1, col2 = st.columns(2)
+        with col1:
+            sharpe_sigmoid_k = st.slider(
+                "Normalize Sigmoid K (Sharpe)",
+                0.0,
+                5.0,
+                value=float(sharpe_cfg.get("normalize_sigmoid_k", 2.5)),
+                step=0.25,
+                key="sharpe_sigmoid_k",
+            )
+        with col2:
+            sharpe_sigmoid_mid = st.slider(
+                "Normalize Sigmoid Mid (Sharpe)",
+                0.0,
+                5.0,
+                value=float(sharpe_cfg.get("normalize_sigmoid_mid", 2.0)),
+                step=0.25,
+                key="sharpe_sigmoid_mid",
+            )
 
         st.subheader("6. Alpha Generation Config")
         alpha_cfg = get_nested(["cas", "alpha_generation_config"], {})
@@ -803,12 +818,146 @@ else:
                             name=risk_profile.value,
                         )
                     )
+
+            # Add custom portfolio if available
+            if st.session_state.custom_portfolio_weights is not None:
+                custom_weights = st.session_state.custom_portfolio_weights
+                # Compute weighted portfolio
+                weighted_values = None
+                for risk_profile, weight in custom_weights.items():
+                    if weight > 0 and risk_profile in results_for_benchmark:
+                        portfolio_df, _, _, _, _ = results_for_benchmark[risk_profile]
+                        if weighted_values is None:
+                            weighted_values = portfolio_df[
+                                ["date", "portfolio_value"]
+                            ].copy()
+                            weighted_values["portfolio_value"] = (
+                                weighted_values["portfolio_value"] * weight
+                            )
+                        else:
+                            weighted_values["portfolio_value"] += (
+                                portfolio_df["portfolio_value"].values * weight
+                            )
+
+                if weighted_values is not None:
+                    fig.add_trace(
+                        go.Scatter(
+                            x=weighted_values["date"],
+                            y=weighted_values["portfolio_value"],
+                            mode="lines",
+                            name="Your Portfolio",
+                            line=dict(dash="dash", width=3),
+                        )
+                    )
+
             fig.update_layout(
                 xaxis_title="Date",
                 yaxis_title="Portfolio Value ($)",
                 hovermode="x unified",
             )
             st.plotly_chart(fig, use_container_width=True)
+
+            st.write("---")
+            st.subheader("Risk Profile Questionnaire")
+            st.write(
+                "Answer the following questions to get a personalized portfolio allocation "
+                "based on your risk profile. The allocation will be a weighted combination of the five core portfolios."
+            )
+
+            with st.form("questionnaire_form"):
+                col1, col2 = st.columns(2)
+                with col1:
+                    investment_horizon = st.selectbox(
+                        "Investment Horizon (Years)",
+                        options=[1, 3, 5, 10, 15, 20, 25, 30],
+                        format_func=lambda x: (
+                            f"{x}+ years" if x >= 10 else f"{x} years"
+                        ),
+                        index=2,  # default 5 years
+                    )
+                with col2:
+                    age = st.number_input(
+                        "Your Age",
+                        min_value=18,
+                        max_value=100,
+                        value=35,
+                        step=1,
+                    )
+
+                primary_goal = st.selectbox(
+                    "Primary Investment Goal",
+                    options=[
+                        "Capital Preservation",
+                        "Income Generation",
+                        "Balanced Growth",
+                        "Aggressive Growth",
+                        "Maximum Returns",
+                    ],
+                    index=2,
+                )
+
+                risk_appetite = st.selectbox(
+                    "What level of drawdown can you tolerate?",
+                    options=[5, 10, 15, 20, 25, 30],
+                    format_func=lambda x: f"{x}% drawdown",
+                    index=3,
+                )
+
+                submitted = st.form_submit_button("Calculate My Portfolio")
+
+            if submitted:
+                # Calculate weights
+                weights = calculate_portfolio_weights(
+                    investment_horizon_years=investment_horizon,
+                    primary_goal=primary_goal,
+                    risk_appetite_drawdown=risk_appetite,
+                    age=age,
+                )
+                st.session_state.custom_portfolio_weights = weights
+
+                # Compute custom portfolio value
+                weighted_values = None
+                for risk_profile, weight in weights.items():
+                    if weight > 0 and risk_profile in results_for_benchmark:
+                        portfolio_df, _, _, _, _ = results_for_benchmark[risk_profile]
+                        if weighted_values is None:
+                            weighted_values = portfolio_df[
+                                ["date", "portfolio_value"]
+                            ].copy()
+                            weighted_values["portfolio_value"] = (
+                                weighted_values["portfolio_value"] * weight
+                            )
+                        else:
+                            weighted_values["portfolio_value"] += (
+                                portfolio_df["portfolio_value"].values * weight
+                            )
+
+                if weighted_values is not None:
+                    st.session_state.custom_portfolio_df = weighted_values
+                else:
+                    st.session_state.custom_portfolio_df = None
+
+                st.rerun()
+
+            # Display custom portfolio weights if available
+            if st.session_state.custom_portfolio_weights is not None:
+                st.write("### Your Personalized Portfolio Allocation")
+                weights_df = pd.DataFrame(
+                    [
+                        {
+                            "Risk Profile": rp.value,
+                            "Weight": f"{weight:.1%}",
+                        }
+                        for rp, weight in st.session_state.custom_portfolio_weights.items()
+                    ]
+                )
+                st.table(weights_df)
+
+                # Option to reset
+                if st.button("Reset Questionnaire"):
+                    st.session_state.custom_portfolio_weights = None
+                    st.session_state.custom_portfolio_df = None
+                    st.rerun()
 
         # =============================
         # TAB 2: Individual Risk Profile

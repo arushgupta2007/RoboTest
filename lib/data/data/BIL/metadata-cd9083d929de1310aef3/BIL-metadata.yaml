@@ -1,0 +1,15 @@
+asset_category: !!python/object/apply:lib.models.assets.AssetCategories
+- short_term_bond
+asset_hash: cd9083d929de1310aef3
+benchmark_asset: SGOV
+data_src: !!python/object/apply:lib.models.assets.DataSrc
+- yfinance
+description: The fund invests substantially all, but at least 80%, of its total assets
+  in the securities comprising the index and in securities that the Adviser determines
+  have economic characteristics that are substantially identical to the economic characteristics
+  of the securities that comprise the index. The index measures the performance of
+  public obligations of the U.S. Treasury that have a remaining maturity of greater
+  than or equal to 1 month and less than 3 months.
+morningstar_rating: 2.0
+name: State Street SPDR Bloomberg 1-3
+ticker: BIL
